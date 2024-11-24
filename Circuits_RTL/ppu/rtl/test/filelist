@@ -1,0 +1,4 @@
+./tb_recip_wrap.sv
+../recip_wrap.sv
+../recip.sv
+/home/shuyuan-19/sim_ver/DW_inv_sqrt.v

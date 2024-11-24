@@ -1,0 +1,3 @@
+./tb_mux6_wrap.sv
+../mux6_wrap.sv
+../mux6.sv

@@ -1,0 +1,36 @@
+ 
+****************************************
+Report : clock_gating
+        -multi_stage
+        -nosplit
+Design : mux4_wrap
+Version: P-2019.03-SP5-6
+Date   : Wed May  1 22:54:16 2024
+****************************************
+
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------
+          |    Number of Clock gating elements    |        1         |
+          |                                       |                  |
+          |    Number of Gated registers          |    80 (100.00%)  |
+          |                                       |                  |
+          |    Number of Ungated registers        |     0 (0.00%)    |
+          |                                       |                  |
+          |    Total number of registers          |       80         |
+          |                                       |                  |
+          |    Number of multi-stage clock gates  |        0         |
+          |                                       |                  |
+          |    Average multi-stage fanout         |        -         |
+          |                                       |                  |
+          |    Number of gated cells              |       80         |
+          |                                       |                  |
+          |    Maximum number of stages           |        1         |
+          |                                       |                  |
+          |    Average number of stages           |        1.0       |
+          ------------------------------------------------------------
+
+
+
+1

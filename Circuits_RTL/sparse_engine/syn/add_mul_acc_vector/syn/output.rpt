@@ -1,0 +1,951 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+              Version P-2019.03-SP5-6 for linux64 - Aug 20, 2020 
+
+                    Copyright (c) 1988 - 2020 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+#****SAIF-******************************************************************
+# Set the design paths
+#**********************************************************************
+set DESIGN_NAME "add_mul_acc_vector"
+add_mul_acc_vector
+set HIER_DESIGNS ""
+source -echo -verbose rtl_source_files.tcl
+################################################################################
+# Define rtl search paths
+################################################################################
+# Network on Chip (NOC)
+append RTL_SEARCH_PATHS "/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/"
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/
+# append RTL_SEARCH_PATHS " /home/zhangsy/IC2023_CHIP_RTL/ISSCC24/src/..."
+################################################################################
+# Define rtl files
+################################################################################
+# Network on Chip (NOC)
+append RTL_SOURCE_FILES " add_mul_acc_vector.sv"
+ add_mul_acc_vector.sv
+append RTL_SOURCE_FILES " add_mul_acc_wrap.sv"
+ add_mul_acc_vector.sv add_mul_acc_wrap.sv
+append RTL_SOURCE_FILES " int8add.sv"
+ add_mul_acc_vector.sv add_mul_acc_wrap.sv int8add.sv
+append RTL_SOURCE_FILES " int24add.sv"
+ add_mul_acc_vector.sv add_mul_acc_wrap.sv int8add.sv int24add.sv
+append RTL_SOURCE_FILES " int8mul.sv"
+ add_mul_acc_vector.sv add_mul_acc_wrap.sv int8add.sv int24add.sv int8mul.sv
+ add_mul_acc_vector.sv add_mul_acc_wrap.sv int8add.sv int24add.sv int8mul.sv
+set netList_path "../syn_rtl"
+../syn_rtl
+set sdc_path "../sdc"
+../sdc
+set log_path "../report"
+../report
+lappend search_path $RTL_SEARCH_PATHS
+. /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/syn_ver /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/sim_ver /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/
+#foreach design $(HIER_DESIGNS) {
+#     lappend search_path /home/zhangsy/...
+#}
+################################################################################
+# environment setup
+###############################################################################
+source setup_env.tcl
+Information: Variable 'hdlin_report_inferred_modules' has been consolidated under the variable 'hdlin_reporting_level'. (INFO-108)
+Information: Use of Variable 'hdlin_report_inferred_modules' is not recommended. This variable will be obsolete in a future release. (INFO-101)
+hdlin_while_loop_iterations = "4096"
+hdlin_while_loop_iterations = "4096"
+################################################################################
+# library setup
+################################################################################
+set stdCell_path "/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a"
+/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a
+# set sram_sp_1024x32_path 
+# set sram_sp_4096x128_path 
+# set sram_dp_128x128_path 
+# set pad_path 
+# set cima_path
+lappend search_path $stdCell_path
+. /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/syn_ver /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/sim_ver /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/ /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a
+# lappend search_path $sram_sp_1024x32_path
+# lappend search_path $sram_sp_4096x128_path
+# lappend search_path $sram_dp_128x128_path
+# lappend search_path $pad_path
+# lappend search_path $cima_path
+set_app_var target_library "tcbn28hpcplusbwp30p140tt0p9v25c.db"
+tcbn28hpcplusbwp30p140tt0p9v25c.db
+set_app_var synthetic_library "dw_foundation.sldb"
+dw_foundation.sldb
+# set additional_link_lib_files 
+# add sram libs to additional_link_lib_files when using them
+# set_app_var link_library "* $target_library $additional_link_lib_files $ synthetic_library"
+set_app_var link_library "* $target_library $synthetic_library"
+* tcbn28hpcplusbwp30p140tt0p9v25c.db dw_foundation.sldb
+# Designware
+lappend synlib_wait_for_design_license "DesignWare-Foundation"
+DesignWare-Foundation
+# Wire Load models
+# lappend link_library "/thu-bloor/common/"
+# Cells dont use
+source -echo -verbose cell_dont_use.tcl
+# NOTE: Shuyuan: This general don't use setting is according to TSMC 28nm standard library user guide
+#       <RN_TCBN28HPCPLUSBWP30P140_190A.pdf> "Chapter 16 Don't use Recommendations"
+# dont use boundary cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/BOUNDARY*]
+Loading db file '/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db'
+Loading db file '/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/dw_foundation.sldb'
+1
+# dont use delay cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/DEL*]
+1
+# dont use Tap cell
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/TAPCELLBWP30P140]
+1
+# dont use clock cells 
+# set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/*CK*]
+# dont use filler cells and part of ECO cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/*FILL*]
+1
+# dont use multi-voltage cells
+# set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/ISO*]
+# set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/LVL*]
+# dont use ECO cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GA*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GBUFF*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GDC*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GDF*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GINV*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GMUX*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GND*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GNR*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GOA*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GOR*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GSDF*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GTIE*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GXNR*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GXOR*]
+1
+# set_dont_use {# tcbn28hpcplusbwp30p140tt0p9v25c/BOUNDARY*
+################################################################################
+# read RTL
+################################################################################
+set_app_var hdlin_enable_hier_map true
+true
+analyze -format sverilog ${RTL_SOURCE_FILES}
+Running PRESTO HDLC
+Compiling source file /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_vector.sv
+Compiling source file /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_wrap.sv
+Compiling source file /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/int8add.sv
+Compiling source file /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/int24add.sv
+Compiling source file /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/int8mul.sv
+Presto compilation completed successfully.
+1
+elaborate ${DESIGN_NAME}
+Loading db file '/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/gtech.db'
+Loading db file '/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/standard.sldb'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully. (add_mul_acc_vector)
+Elaborated 1 design.
+Current design is now 'add_mul_acc_vector'.
+Information: Building the design 'add_mul_acc_wrap'. (HDL-193)
+Warning:  /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_wrap.sv:38: unsigned to signed assignment occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine add_mul_acc_wrap line 73 in file
+		'/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_wrap.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     all_reg_reg     | Flip-flop |  24   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     bk_reg_reg      | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     wet_reg_reg     | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  a_sparse_reg_reg   | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine add_mul_acc_wrap line 88 in file
+		'/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_wrap.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     res_reg_reg     | Flip-flop |  24   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (add_mul_acc_wrap)
+Information: Building the design 'int8add'. (HDL-193)
+Presto compilation completed successfully. (int8add)
+Information: Building the design 'int24add'. (HDL-193)
+Presto compilation completed successfully. (int24add)
+Information: Building the design 'int8mul'. (HDL-193)
+Presto compilation completed successfully. (int8mul)
+1
+foreach design ${HIER_DESIGNS} {
+    if {[filter [get_designs -quiet *] "@hdl_template == $design"] != ""} {
+        remove_design -hierarchy [filter [get_designs -quiet *] "@hdl_template == $design"]
+    }
+}
+write -f verilog -hier -output "${netList_path}/${DESIGN_NAME}_interm.sv"
+Writing verilog file '/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn_rtl/add_mul_acc_vector_interm.sv'.
+1
+# foreach design ${HIER_DESIGNS} {
+#     # read_verilog ${design}.mapped.v
+#     read_ddc ${design}.mapped.doc
+#}
+set_verification_top
+1
+set_app_var link_portname_allow_period_to_match_underscore true
+true
+set_app_var link_portname_allow_square_bracket_to_match_underscore true
+true
+# Set the name of the report file
+set rpt_file "${DESIGN_NAME}.rpt"
+add_mul_acc_vector.rpt
+################################################################################
+# Link designs
+################################################################################
+current_design ${DESIGN_NAME}
+Current design is 'add_mul_acc_vector'.
+{add_mul_acc_vector}
+link
+
+  Linking design 'add_mul_acc_vector'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (5 designs)               /home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn/add_mul_acc_vector.db, etc
+  tcbn28hpcplusbwp30p140tt0p9v25c (library) /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db
+  dw_foundation.sldb (library) /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/dw_foundation.sldb
+
+1
+list_designs -show_file
+
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn/add_mul_acc_vector.db
+add_mul_acc_vector (*)
+
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn/add_mul_acc_wrap.db
+add_mul_acc_wrap
+
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn/int8add.db
+int8add
+
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn/int24add.db
+int24add
+
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn/int8mul.db
+int8mul
+1
+################################################################################
+# Don't optimize ${HIER_DESIGNS}
+################################################################################
+if {${HIER_DESIGNS} != ""} {
+ set_dont_touch [get_designs ${HER_DESIGNS}]
+
+ set_boundary_optimization ${HIER_DESIGNS} false
+ set_app_var compilel_preserve_subdesign_interfaces true
+ set_app_var compile_enable_constant_propagation_with_no_boundary_opt false
+}
+################################################################################
+# Timing and physical constraints
+################################################################################
+source -echo -verbose ${DESIGN_NAME}.constraints.tcl
+# generate clocks
+#create_clock -name clk1 -period 10 -waveform {0 5} clk_p
+#set_input_delay 2.5 -clock clk1 -max [all_inputs]
+#set_input_delay 1 -clock clk1 -min [all_inputs]
+#set_output_delay 2.5 -clock clk1 [all_outputs]
+set T_CLKV_PER   1.25
+1.25
+set T_CLKV_RISE  0
+0
+set T_CLKV_FALL  [expr $T_CLKV_PER/2]
+0.625
+create_clock -name clk1 -period $T_CLKV_PER -waveform [list $T_CLKV_RISE $T_CLKV_FALL] clk 
+1
+set_input_delay 0 -clock clk1 -max [all_inputs]
+1
+set_input_delay 0 -clock clk1 -min [all_inputs]
+1
+set_output_delay 0 -clock clk1 [all_outputs]
+1
+remove_input_delay -clock clk1 clk
+1
+set_false_path -from rst_n
+1
+1
+identify_clock_gating
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8mul' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int24add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'int8add' from '(none)' to 'ZeroWireload'. (OPT-170)
+Information: Changed wire load model for 'add_mul_acc_wrap' from '(none)' to 'ZeroWireload'. (OPT-170)
+Warning: Design 'add_mul_acc_vector' contains 2 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+Information: Starting design-scoped clock gating circuitry identification (PWR-876)
+Information: No gating element has been automatically identified (PWR-878)
+0
+report_clock_gating -multi_stage -nosplit > ${log_path}/${DESIGN_NAME}.instaniated_clock_gates.rpt
+# set_perserver_clock_gate [get_cells -hierarchical -filter "@ref_name =~ POSTING*"]
+set_fix_multiple_port_nets -all -buffer_constants
+1
+check_design
+ 
+****************************************
+check_design summary:
+Version:     P-2019.03-SP5-6
+Date:        Sun Apr 28 14:47:51 2024
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               1
+    Nets connected to multiple pins on same cell (LINT-33)          1
+--------------------------------------------------------------------------------
+
+Warning: In design 'add_mul_acc_wrap', the same net is connected to more than one pin on submodule 'int24add_i'. (LINT-33)
+   Net 'add24_in2_23' is connected to pins 'b[23]', 'b[22]'', 'b[21]', 'b[20]', 'b[19]', 'b[18]', 'b[17]', 'b[16]', 'b[15]'.
+1
+uniquify
+Information: Uniquified 16 instances of design 'add_mul_acc_wrap'. (OPT-1056)
+Information: Uniquified 16 instances of design 'int8add'. (OPT-1056)
+Information: Uniquified 16 instances of design 'int24add'. (OPT-1056)
+Information: Uniquified 16 instances of design 'int8mul'. (OPT-1056)
+1
+################################################################################
+# compile setup
+################################################################################
+source setup_compile.tcl
+Information: Command 'set_max_leakage_power' is obsolete and is being ignored. (INFO-102)
+Information: Command 'set_max_dynamic_power' is obsolete and is being ignored. (INFO-102)
+Information: Variable 'compile_sequential_area_recovery' is obsolete and is being ignored. (INFO-100)
+Information: Variable 'compile_new_boolean_structure' is obsolete and is being ignored. (INFO-100)
+Information: Command 'set_resource_allocation' does not have any effect in compile_ultra. (INFO-106)
+Information: Command 'set_resource_implementation' is obsolete and is being ignored. (INFO-102)
+1
+# disable register merging
+set_app_var compile_enable_register_merging false
+false
+print_variable_group compile
+auto_wire_load_selection  = "true"
+compile_assume_fully_decoded_three_state_busses = "false"
+compile_checkpoint_phases = "false"
+compile_cpu_limit         = "0.0"
+compile_create_wire_load_table = "false"
+compile_delete_unloaded_sequential_cells = "true"
+compile_disable_hierarchical_inverter_opt = "false"
+compile_dont_touch_annotated_cell_during_inplace_opt = "false"
+compile_enable_constant_propagation_with_no_boundary_opt = "true"
+compile_fix_cell_degradation = "false"
+compile_implementation_selection = "true"
+compile_instance_name_prefix = "U"
+compile_instance_name_suffix = ""
+compile_log_format        = "  %elap_time %area %wns %tns %drc %endpoint"
+compile_negative_logic_methodology = "false"
+compile_no_new_cells_at_top_level = "false"
+compile_preserve_subdesign_interfaces = "false"
+compile_retime_license_behavior = "wait"
+compile_seqmap_no_scan_cell = "true"
+compile_top_acs_partition = "false"
+compile_top_all_paths     = "false"
+compile_update_annotated_delays_during_inplace_opt = "true"
+compile_use_low_timing_effort = "false"
+default_port_connection_class = "universal"
+dont_touch_nets_with_size_only_cells = "false"
+enable_recovery_removal_arcs = "false"
+port_complement_naming_style = "%s_BAR"
+reoptimize_design_changed_list_file_name = ""
+rtl_load_resistance_factor = "0.0"
+1
+set_host_options -max_cores 16
+1
+################################################################################
+# compile
+################################################################################
+compile_ultra -no_autoungroup -no_seq_output_inversion -gate_clock
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Information: Running optimization using a maximum of 16 cores. (OPT-1500)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | P-2019.03-DWBB_201903.4 |     *     |
+| Licensed DW Building Blocks        | P-2019.03-DWBB_201903.4 |     *     |
+============================================================================
+
+
+Information: There are 16 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'add_mul_acc_vector'
+Information: Performing clock-gating with positive edge logic: 'integrated' and negative edge logic: 'integrated'. (PWR-1047)
+
+Loaded alib file './alib-52/tcbn28hpcplusbwp30p140tt0p9v25c.db.alib'
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'add_mul_acc_vector'
+  Processing 'add_mul_acc_wrap_0'
+  Processing 'int24add_0'
+ Implement Synthetic for 'int24add_0'.
+  Processing 'int8mul_0'
+ Implement Synthetic for 'int8mul_0'.
+  Processing 'int8add_0'
+ Implement Synthetic for 'int8add_0'.
+  Processing 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_0'
+  Mapping integrated clock gating circuitry
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'TIELBWP30P140' in the library 'tcbn28hpcplusbwp30p140tt0p9v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'TIEHBWP30P140' in the library 'tcbn28hpcplusbwp30p140tt0p9v25c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Skipping clock gating on design add_mul_acc_vector, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int24add_0_DW01_add_J1_0_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8mul_0_DW_mult_tc_J1_0_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design int8add_0_DW01_add_J1_0_14, since there are no registers. (PWR-806)
+Information: Performing clock-gating on design add_mul_acc_wrap_15. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_7. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_8. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_9. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_10. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_11. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_12. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_13. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_14. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_0. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_1. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_2. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_3. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_4. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_5. (PWR-730)
+Information: Performing clock-gating on design add_mul_acc_wrap_6. (PWR-730)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: Added key list 'DesignWare' to design 'int8add_15'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_15'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_15'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_14'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_14'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_14'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_13'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_13'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_13'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_12'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_12'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_12'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_11'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_11'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_11'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_10'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_10'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_10'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_9'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_9'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_9'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_8'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_8'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_8'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_7'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_7'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_7'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_6'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_6'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_6'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_5'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_5'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_5'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_4'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_4'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_4'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_3'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_3'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_3'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_2'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_2'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_2'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_1'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_1'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_1'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8add_0'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int24add_0'. (DDB-72)
+Information: Added key list 'DesignWare' to design 'int8mul_0'. (DDB-72)
+  Mapping Optimization (Phase 1)
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:14    5961.3      0.00       0.0       0.0                           25714.8613
+    0:00:14    5961.3      0.00       0.0       0.0                           25714.8613
+    0:00:14    5961.3      0.00       0.0       0.0                           25714.8613
+    0:00:15    5961.3      0.00       0.0       0.0                           25714.8613
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:18    5667.0      0.00       0.0       0.0                           21977.7793
+    0:00:18    5667.0      0.00       0.0       0.0                           21977.7793
+    0:00:18    5667.0      0.00       0.0       0.0                           21977.7793
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:19    5667.0      0.00       0.0       0.0                           21975.6602
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+  Global Optimization (Phase 41)
+    0:00:19    5989.5      0.00       0.0       0.0                           25666.0918
+    0:00:19    5989.5      0.00       0.0       0.0                           25666.0918
+    0:00:19    5989.5      0.00       0.0       0.0                           25666.0918
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+    0:00:20    5707.3      0.00       0.0       0.0                           22110.1504
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:20    5675.0      0.00       0.0       0.0                           22106.0977
+    0:00:21    5675.0      0.00       0.0       0.0                           22106.0977
+    0:00:21    5675.0      0.00       0.0       0.0                           22106.0977
+    0:00:21    5675.0      0.00       0.0       0.0                           22106.0977
+    0:00:21    5675.0      0.00       0.0       0.0                           22106.0977
+    0:00:22    5634.7      0.00       0.0       0.0                           21931.0293
+    0:00:22    5634.7      0.00       0.0       0.0                           21931.0293
+    0:00:22    5634.7      0.00       0.0       0.0                           21931.0293
+    0:00:22    5634.7      0.00       0.0       0.0                           21931.0293
+    0:00:22    5634.7      0.00       0.0       0.0                           21931.0293
+    0:00:22    5634.7      0.00       0.0       0.0                           21931.0293
+Loading db file '/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'add_mul_acc_vector' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'add_mul_acc[15].add_mul_acc_wrap_i/rst_n': 1152 load(s), 1 driver(s)
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+1
+set_app_var uniquify_naming_style "${DESIGN_NAME}_%s_%d"
+add_mul_acc_vector_%s_%d
+uniquify -force
+Information: Uniquified 1 instances of design 'int24add_15'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_15'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_15'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_15'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_0'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_1'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_2'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_3'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_4'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_5'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_6'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_7'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_8'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_9'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_10'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_11'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_12'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_13'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int24add_14'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_0'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_1'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_2'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_3'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_4'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_5'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_6'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_7'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_8'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_9'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_10'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_11'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_12'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_13'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8mul_14'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_0'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_1'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_2'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_3'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_4'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_5'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_6'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_7'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_8'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_9'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_10'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_11'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_12'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_13'. (OPT-1056)
+Information: Uniquified 1 instances of design 'int8add_14'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_0'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_1'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_2'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_3'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_4'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_5'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_6'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_7'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_8'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_9'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_10'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_11'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_12'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_13'. (OPT-1056)
+Information: Uniquified 1 instances of design 'SNPS_CLOCK_GATE_HIGH_add_mul_acc_wrap_0_14'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_15'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_7'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_8'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_9'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_10'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_11'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_12'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_13'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_14'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_0'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_1'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_2'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_3'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_4'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_5'. (OPT-1056)
+Information: Uniquified 1 instances of design 'add_mul_acc_wrap_6'. (OPT-1056)
+1
+change_names -rules verilog -hier
+1
+################################################################################
+# generate constraints file
+################################################################################
+# write_sdc "${sdc_path}/${DESIGN_NAME}.sdc" -version 1.7
+write_sdc -nosplit ${sdc_path}/${DESIGN_NAME}.mapped.sdc
+1
+update_timing
+Information: Updating design information... (UID-85)
+Warning: Design 'add_mul_acc_vector' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+1
+################################################################################
+# generate reports
+################################################################################
+report_clock_gating -multi_stage -nosplit > ${log_path}/${DESIGN_NAME}.instaniated_clock_gates.rpt
+source report.tcl
+################################################################################
+# generate output netlist
+################################################################################
+# Hongyang: do not remove design for the initial DC run
+# remove_design -hierarchy [get_designs -quiet ${HIER_DESIGNS}]
+write -f verilog -hier -output "${netList_path}/${DESIGN_NAME}.mapped.v"
+Writing verilog file '/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/syn/add_mul_acc_vector/syn_rtl/add_mul_acc_vector.mapped.v'.
+1
+write -f ddc -hier -output "${netList_path}/${DESIGN_NAME}.mapped.ddc"
+Writing ddc file '../syn_rtl/add_mul_acc_vector.mapped.ddc'.
+1
+report_timing_requirements
+ 
+****************************************
+Report : timing_requirements
+        -attributes
+Design : add_mul_acc_vector
+Version: P-2019.03-SP5-6
+Date   : Sun Apr 28 14:48:20 2024
+****************************************
+
+Description                            Setup               Hold
+--------------------------------------------------------------------------------
+TIMING EXCEPTION                       FALSE               FALSE
+	-from    rst_n
+
+1
+# Hongyang: Create block abstraction for future synthesis 
+# create_block_abstraction
+# write -f ddc -hier -output "${netList_path}/${DESIGN_NAME}.abstract.ddc"
+exit
+
+Thank you...

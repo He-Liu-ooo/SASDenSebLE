@@ -1,0 +1,39 @@
+****************************************
+Report : Time Based Power (Cycle Accurate)
+Design : int16add_acc_vector
+Version: Q-2019.12-SP5-3
+Date   : Wed May  1 20:23:01 2024
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           5.655e-04 6.273e-05 3.927e-07 6.286e-04 (96.52%)  i
+register                -1.131e-11
+                                     0.0000 1.804e-05 1.804e-05 ( 2.77%)  
+combinational              0.0000    0.0000 4.656e-06 4.656e-06 ( 0.71%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power          = 6.273e-05   ( 9.63%)
+  Cell Internal Power          = 5.655e-04   (86.82%)
+  Cell Leakage Power           = 2.309e-05   ( 3.54%)
+                                 ---------
+Total Power                    = 6.513e-04  (100.00%)
+
+X Transition Power             =    0.0000
+CAPP Estimated Glitching Power =    0.0000
+
+Peak Power                     = 2.645e-03
+Peak Time                      =        65
+
+1

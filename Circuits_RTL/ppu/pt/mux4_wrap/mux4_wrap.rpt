@@ -1,0 +1,38 @@
+****************************************
+Report : Time Based Power (Cycle Accurate)
+Design : mux4_wrap
+Version: Q-2019.12-SP5-3
+Date   : Thu May  2 16:34:11 2024
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           2.756e-05 2.693e-06 8.406e-09 3.027e-05 (66.07%)  i
+register                1.298e-05 6.382e-07 8.441e-07 1.446e-05 (31.57%)  
+combinational           6.528e-07 3.222e-07 1.073e-07 1.082e-06 ( 2.36%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power          = 3.653e-06   ( 7.97%)
+  Cell Internal Power          = 4.120e-05   (89.93%)
+  Cell Leakage Power           = 9.598e-07   ( 2.10%)
+                                 ---------
+Total Power                    = 4.581e-05  (100.00%)
+
+X Transition Power             = 1.651e-07
+CAPP Estimated Glitching Power =    0.0000
+
+Peak Power                     = 1.997e-04
+Peak Time                      =       140
+
+1

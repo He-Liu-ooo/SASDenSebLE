@@ -1,0 +1,1848 @@
+ 
+****************************************
+check_design summary:
+Version:     P-2019.03-SP5-6
+Date:        Tue Apr 30 21:58:16 2024
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      1
+    Unconnected ports (LINT-28)                                     1
+--------------------------------------------------------------------------------
+
+Warning: In design 'recip_fake', port 't_inst' is not connected to any nets. (LINT-28)
+1
+ 
+****************************************
+Report : area
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp30p140tt0p9v25c (File: /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db)
+
+Number of ports:                           33
+Number of nets:                            47
+Number of cells:                           31
+Number of combinational cells:             31
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         15
+Number of references:                      13
+
+Combinational area:                 12.852000
+Buf/Inv area:                        3.780000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    12.852000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------
+recip_fake                          12.8520    100.0   12.8520     0.0000  0.0000  recip_fake
+--------------------------------  ---------  -------  --------  ---------  ------  ---------
+Total                                                  12.8520     0.0000  0.0000
+
+1
+ 
+****************************************
+Report : design
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Design allows ideal nets on clock nets.
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp30p140tt0p9v25c (File: /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db)
+
+Local Link Library:
+
+    {tcbn28hpcplusbwp30p140tt0p9v25c.db}
+
+Flip-Flop Types:
+
+    No flip-flop types specified.
+
+Latch Types:
+
+    No latch types specified.
+
+Operating Conditions:
+
+
+    Operating Condition Name : tt0p9v25c
+    Library : tcbn28hpcplusbwp30p140tt0p9v25c
+    Process :   1.00
+    Temperature :  25.00
+    Voltage :   0.90
+    Interconnect Model : balanced_tree
+
+Wire Loading Model:
+
+    Selected automatically from the total cell area.
+
+Name           :   ZeroWireload
+Location       :   tcbn28hpcplusbwp30p140tt0p9v25c
+Resistance     :   1e-05
+Capacitance    :   1
+Area           :   0
+Slope          :   0
+Fanout   Length   Points Average Cap Std Deviation
+--------------------------------------------------------------
+     1     0.00
+     2     0.00
+     3     0.00
+     4     0.00
+     5     0.00
+     6     0.00
+     7     0.00
+     8     0.00
+     9     0.00
+    10     0.00
+    11     0.00
+    12     0.00
+    13     0.00
+    14     0.00
+    15     0.00
+    16     0.00
+    17     0.00
+    18     0.00
+    19     0.00
+    20     0.00
+
+
+
+Wire Loading Model Mode: segmented.
+
+Timing Ranges:
+
+    No timing ranges specified.
+
+Pin Input Delays:
+
+    None specified.
+
+Pin Output Delays:
+
+    None specified.
+
+Disabled Timing Arcs:
+
+    No arcs disabled.
+
+Required Licenses:
+
+    DesignWare
+
+Design Parameters:
+
+    None specified.
+1
+ 
+****************************************
+Report : cell
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+u5                        ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u6                        ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u7                        ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u8                        INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u9                        INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u10                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u11                       NR2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u12                       OAI32D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.756000  
+u13                       ND4D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u14                       ND4D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u15                       NR4D0BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u16                       NR4D0BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u17                       NR3D0BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.504000  
+u18                       AOI31D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u19                       AOI221D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.756000  
+u20                       OAI211D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u21                       INR3D0BWP30P140 tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u22                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u23                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u24                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u25                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u26                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u27                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u28                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u29                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u30                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u31                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u32                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u33                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u34                       AOI21D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.504000  
+u35                       OA21D1BWP30P140 tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+--------------------------------------------------------------------------------
+Total 31 cells                                            12.852000
+1
+ 
+****************************************
+Report : reference
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AOI21D1BWP30P140   tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.504000       1      0.504000  
+AOI31D1BWP30P140   tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000       1      0.630000  
+AOI221D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.756000       1      0.756000  
+INR3D0BWP30P140    tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000       1      0.630000  
+INVD1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.252000      15      3.780000  
+ND2D1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.378000       3      1.134000  
+ND4D1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000       2      1.260000  
+NR2D1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.378000       1      0.378000  
+NR3D0BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.504000       1      0.504000  
+NR4D0BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000       2      1.260000  
+OA21D1BWP30P140    tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000       1      0.630000  
+OAI32D1BWP30P140   tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.756000       1      0.756000  
+OAI211D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000       1      0.630000  
+-----------------------------------------------------------------------------
+Total 13 references                                    12.852000
+1
+ 
+****************************************
+Report : port
+        -verbose
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+
+                       Pin      Wire     Max     Max     Connection
+Port           Dir     Load     Load     Trans   Cap     Class      Attrs
+--------------------------------------------------------------------------------
+inst_a[0]      in      0.0000   0.0000   --      --      --         
+inst_a[1]      in      0.0000   0.0000   --      --      --         
+inst_a[2]      in      0.0000   0.0000   --      --      --         
+inst_a[3]      in      0.0000   0.0000   --      --      --         
+inst_a[4]      in      0.0000   0.0000   --      --      --         
+inst_a[5]      in      0.0000   0.0000   --      --      --         
+inst_a[6]      in      0.0000   0.0000   --      --      --         
+inst_a[7]      in      0.0000   0.0000   --      --      --         
+inst_a[8]      in      0.0000   0.0000   --      --      --         
+inst_a[9]      in      0.0000   0.0000   --      --      --         
+inst_a[10]     in      0.0000   0.0000   --      --      --         
+inst_a[11]     in      0.0000   0.0000   --      --      --         
+inst_a[12]     in      0.0000   0.0000   --      --      --         
+inst_a[13]     in      0.0000   0.0000   --      --      --         
+inst_a[14]     in      0.0000   0.0000   --      --      --         
+inst_a[15]     in      0.0000   0.0000   --      --      --         
+b_inst[0]      out     0.0000   0.0000   --      --      --         
+b_inst[1]      out     0.0000   0.0000   --      --      --         
+b_inst[2]      out     0.0000   0.0000   --      --      --         
+b_inst[3]      out     0.0000   0.0000   --      --      --         
+b_inst[4]      out     0.0000   0.0000   --      --      --         
+b_inst[5]      out     0.0000   0.0000   --      --      --         
+b_inst[6]      out     0.0000   0.0000   --      --      --         
+b_inst[7]      out     0.0000   0.0000   --      --      --         
+b_inst[8]      out     0.0000   0.0000   --      --      --         
+b_inst[9]      out     0.0000   0.0000   --      --      --         
+b_inst[10]     out     0.0000   0.0000   --      --      --         
+b_inst[11]     out     0.0000   0.0000   --      --      --         
+b_inst[12]     out     0.0000   0.0000   --      --      --         
+b_inst[13]     out     0.0000   0.0000   --      --      --         
+b_inst[14]     out     0.0000   0.0000   --      --      --         
+b_inst[15]     out     0.0000   0.0000   --      --      --         
+t_inst         out     0.0000   0.0000   --      --      --         
+
+
+              External  Max             Min                Min       Min
+              Number    Wireload        Wireload           Pin       Wire
+Port          Points    Model           Model              Load      Load
+--------------------------------------------------------------------------------
+inst_a[0]          1      --              --              --        -- 
+inst_a[1]          1      --              --              --        -- 
+inst_a[2]          1      --              --              --        -- 
+inst_a[3]          1      --              --              --        -- 
+inst_a[4]          1      --              --              --        -- 
+inst_a[5]          1      --              --              --        -- 
+inst_a[6]          1      --              --              --        -- 
+inst_a[7]          1      --              --              --        -- 
+inst_a[8]          1      --              --              --        -- 
+inst_a[9]          1      --              --              --        -- 
+inst_a[10]         1      --              --              --        -- 
+inst_a[11]         1      --              --              --        -- 
+inst_a[12]         1      --              --              --        -- 
+inst_a[13]         1      --              --              --        -- 
+inst_a[14]         1      --              --              --        -- 
+inst_a[15]         1      --              --              --        -- 
+b_inst[0]          1      --              --              --        -- 
+b_inst[1]          1      --              --              --        -- 
+b_inst[2]          1      --              --              --        -- 
+b_inst[3]          1      --              --              --        -- 
+b_inst[4]          1      --              --              --        -- 
+b_inst[5]          1      --              --              --        -- 
+b_inst[6]          1      --              --              --        -- 
+b_inst[7]          1      --              --              --        -- 
+b_inst[8]          1      --              --              --        -- 
+b_inst[9]          1      --              --              --        -- 
+b_inst[10]         1      --              --              --        -- 
+b_inst[11]         1      --              --              --        -- 
+b_inst[12]         1      --              --              --        -- 
+b_inst[13]         1      --              --              --        -- 
+b_inst[14]         1      --              --              --        -- 
+b_inst[15]         1      --              --              --        -- 
+t_inst             1      --              --              --        -- 
+
+                    Input Delay
+                  Min             Max       Related   Max
+Input Port    Rise    Fall    Rise    Fall   Clock  Fanout
+--------------------------------------------------------------------------------
+inst_a[0]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[1]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[2]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[3]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[4]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[5]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[6]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[7]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[8]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[9]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[10]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[11]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[12]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[13]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[14]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+inst_a[15]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+
+
+               Max Drive      Min Drive      Resistance    Min    Min       Cell
+Input Port    Rise    Fall   Rise    Fall   Max     Min    Cap    Fanout    Deg
+--------------------------------------------------------------------------------
+inst_a[0]     --      --     --      --     --      --     --     --        -- 
+inst_a[1]     --      --     --      --     --      --     --     --        -- 
+inst_a[2]     --      --     --      --     --      --     --     --        -- 
+inst_a[3]     --      --     --      --     --      --     --     --        -- 
+inst_a[4]     --      --     --      --     --      --     --     --        -- 
+inst_a[5]     --      --     --      --     --      --     --     --        -- 
+inst_a[6]     --      --     --      --     --      --     --     --        -- 
+inst_a[7]     --      --     --      --     --      --     --     --        -- 
+inst_a[8]     --      --     --      --     --      --     --     --        -- 
+inst_a[9]     --      --     --      --     --      --     --     --        -- 
+inst_a[10]    --      --     --      --     --      --     --     --        -- 
+inst_a[11]    --      --     --      --     --      --     --     --        -- 
+inst_a[12]    --      --     --      --     --      --     --     --        -- 
+inst_a[13]    --      --     --      --     --      --     --     --        -- 
+inst_a[14]    --      --     --      --     --      --     --     --        -- 
+inst_a[15]    --      --     --      --     --      --     --     --        -- 
+
+
+               Max Tran        Min Tran
+Input Port    Rise    Fall    Rise    Fall
+--------------------------------------------------------------------------------
+inst_a[0]     --      --      --      -- 
+inst_a[1]     --      --      --      -- 
+inst_a[2]     --      --      --      -- 
+inst_a[3]     --      --      --      -- 
+inst_a[4]     --      --      --      -- 
+inst_a[5]     --      --      --      -- 
+inst_a[6]     --      --      --      -- 
+inst_a[7]     --      --      --      -- 
+inst_a[8]     --      --      --      -- 
+inst_a[9]     --      --      --      -- 
+inst_a[10]    --      --      --      -- 
+inst_a[11]    --      --      --      -- 
+inst_a[12]    --      --      --      -- 
+inst_a[13]    --      --      --      -- 
+inst_a[14]    --      --      --      -- 
+inst_a[15]    --      --      --      -- 
+
+
+                    Output Delay
+                  Min             Max      Related  Fanout
+Output Port   Rise    Fall    Rise    Fall  Clock     Load
+--------------------------------------------------------------------------------
+b_inst[0]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[1]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[2]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[3]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[4]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[5]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[6]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[7]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[8]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[9]     0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[10]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[11]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[12]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[13]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[14]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+b_inst[15]    0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+t_inst        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+
+1
+ 
+****************************************
+Report : isolate_ports
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+================================================================================
+Port Name     Cell Name      Inst.Name      Type      Forced Insertion
+================================================================================
+================================================================================
+1
+ 
+****************************************
+Report : net
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+Design        Wire Load Model            Library
+------------------------------------------------
+recip_fake             ZeroWireload      tcbn28hpcplusbwp30p140tt0p9v25c
+
+
+Net
+ Fanout    Fanin     Load      LoadUR    LoadUF    LoadLR    LoadLF    Resist    Pins      Attr
+-----------------------------------------------------------------------------------------------
+b_inst[0]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+b_inst[1]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[2]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[3]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+b_inst[4]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[5]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[6]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[7]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[8]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[9]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[10]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[11]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[12]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[13]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[14]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+b_inst[15]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+inst_a[0]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+inst_a[1]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[2]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[3]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[4]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[5]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[6]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[7]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[8]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[9]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[10]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[11]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[12]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[13]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[14]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+inst_a[15]
+      8         1        0.00      0.00      0.00      0.00      0.00      0.00       9    
+n1
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n2
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n3
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n4
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n5
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n6
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n7
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n8
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n9
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n10
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n11
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n12
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n13
+     13         1        0.01      0.01      0.01      0.01      0.01      0.00      14    
+n14
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+n15
+      3         1        0.00      0.00      0.00      0.00      0.00      0.00       4    
+-----------------------------------------------------------------------------------------------
+Total 47 nets
+     85        47        0.04      0.04      0.03      0.04      0.03      0.00     132
+Maximum
+     13         1        0.01      0.01      0.01      0.01      0.01      0.00      14
+Average
+   1.81      1.00        0.00      0.00      0.00      0.00      0.00      0.00    2.81
+1
+ 
+****************************************
+Report : compile_options
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Design                                   Compile Option         Value
+--------------------------------------------------------------------------------
+recip_fake                               flatten                false
+                                         structure              true
+                                         structure_boolean      true
+                                         structure_timing       true
+                                         fix_multiple_port_nets feedthroughs
+                                                                constants
+                                                                outputs
+                                                                buffer_constants
+                                         isolate_port           disabled
+--------------------------------------------------------------------------------
+1
+ 
+****************************************
+Report : constraint
+        -all_violators
+        -verbose
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+
+    Net: b_inst[1]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[2]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[4]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[5]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[6]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[7]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[8]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[9]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[10]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[11]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[12]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[13]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[14]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: b_inst[15]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Design: recip_fake
+
+    max_leakage_power          0.00
+  - Current Leakage Power     43.96
+  ----------------------------------
+    Slack                    -43.96  (VIOLATED)
+
+
+1
+ 
+****************************************
+Report : timing
+        -path end
+        -delay min
+        -max_paths 10
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+b_inst[0] (out)                     0.01 f            0.00         0.01
+b_inst[1] (out)                     0.01 f            0.00         0.01
+b_inst[3] (out)                     0.01 f            0.00         0.01
+b_inst[9] (out)                     0.04 f            0.00         0.04
+b_inst[8] (out)                     0.04 f            0.00         0.04
+b_inst[7] (out)                     0.04 f            0.00         0.04
+b_inst[6] (out)                     0.04 f            0.00         0.04
+b_inst[5] (out)                     0.04 f            0.00         0.04
+b_inst[4] (out)                     0.04 f            0.00         0.04
+b_inst[2] (out)                     0.04 f            0.00         0.04
+
+1
+ 
+****************************************
+Report : timing
+        -path end
+        -delay max
+        -max_paths 10
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+b_inst[12] (out)                    0.16 r            1.25         1.09
+b_inst[11] (out)                    0.16 r            1.25         1.09
+b_inst[10] (out)                    0.16 r            1.25         1.09
+b_inst[9] (out)                     0.16 r            1.25         1.09
+b_inst[8] (out)                     0.16 r            1.25         1.09
+b_inst[7] (out)                     0.16 r            1.25         1.09
+b_inst[6] (out)                     0.16 r            1.25         1.09
+b_inst[5] (out)                     0.16 r            1.25         1.09
+b_inst[4] (out)                     0.16 r            1.25         1.09
+b_inst[2] (out)                     0.16 r            1.25         1.09
+
+1
+ 
+****************************************
+Report : timing
+        -path full_clock
+        -delay min
+        -input_pins
+        -nets
+        -max_paths 10
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[0] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  inst_a[15] (in)                          0.00       0.00 r
+  inst_a[15] (net)               8         0.00       0.00 r
+  u34/A1 (AOI21D1BWP30P140)                0.00       0.00 r
+  u34/ZN (AOI21D1BWP30P140)                0.01       0.01 f
+  b_inst[0] (net)                2         0.00       0.01 f
+  b_inst[0] (out)                          0.00       0.01 f
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[1] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u35/A1 (OA21D1BWP30P140)                 0.00       0.00 f
+  u35/Z (OA21D1BWP30P140)                  0.01       0.01 f
+  b_inst[1] (net)                1         0.00       0.01 f
+  b_inst[1] (out)                          0.00       0.01 f
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[3] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  b_inst[3] (out)                          0.00       0.01 f
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[9] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u27/I (INVD1BWP30P140)                   0.00       0.04 r
+  u27/ZN (INVD1BWP30P140)                  0.01       0.04 f
+  b_inst[9] (net)                1         0.00       0.04 f
+  b_inst[9] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[8] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u26/I (INVD1BWP30P140)                   0.00       0.04 r
+  u26/ZN (INVD1BWP30P140)                  0.01       0.04 f
+  b_inst[8] (net)                1         0.00       0.04 f
+  b_inst[8] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[7] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u25/I (INVD1BWP30P140)                   0.00       0.04 r
+  u25/ZN (INVD1BWP30P140)                  0.01       0.04 f
+  b_inst[7] (net)                1         0.00       0.04 f
+  b_inst[7] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[6] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u24/I (INVD1BWP30P140)                   0.00       0.04 r
+  u24/ZN (INVD1BWP30P140)                  0.01       0.04 f
+  b_inst[6] (net)                1         0.00       0.04 f
+  b_inst[6] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[5] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u23/I (INVD1BWP30P140)                   0.00       0.04 r
+  u23/ZN (INVD1BWP30P140)                  0.01       0.04 f
+  b_inst[5] (net)                1         0.00       0.04 f
+  b_inst[5] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[4] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u22/I (INVD1BWP30P140)                   0.00       0.04 r
+  u22/ZN (INVD1BWP30P140)                  0.01       0.04 f
+  b_inst[4] (net)                1         0.00       0.04 f
+  b_inst[4] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: inst_a[15] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[2] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[15] (in)                          0.00       0.00 f
+  inst_a[15] (net)               8         0.00       0.00 f
+  u21/A1 (INR3D0BWP30P140)                 0.00       0.00 f
+  u21/ZN (INR3D0BWP30P140)                 0.01       0.01 f
+  b_inst[3] (net)                2         0.00       0.01 f
+  u8/I (INVD1BWP30P140)                    0.00       0.01 f
+  u8/ZN (INVD1BWP30P140)                   0.02       0.04 r
+  n13 (net)                     13         0.00       0.04 r
+  u9/I (INVD1BWP30P140)                    0.00       0.04 r
+  u9/ZN (INVD1BWP30P140)                   0.01       0.04 f
+  b_inst[2] (net)                1         0.00       0.04 f
+  b_inst[2] (out)                          0.00       0.04 f
+  data arrival time                                   0.04
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.04
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+1
+ 
+****************************************
+Report : timing
+        -path full_clock
+        -delay max
+        -input_pins
+        -nets
+        -max_paths 10
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[12] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u30/I (INVD1BWP30P140)                   0.00       0.15 f
+  u30/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[12] (net)               1         0.00       0.16 r
+  b_inst[12] (out)                         0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[11] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u29/I (INVD1BWP30P140)                   0.00       0.15 f
+  u29/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[11] (net)               1         0.00       0.16 r
+  b_inst[11] (out)                         0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[10] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u28/I (INVD1BWP30P140)                   0.00       0.15 f
+  u28/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[10] (net)               1         0.00       0.16 r
+  b_inst[10] (out)                         0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[9] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u27/I (INVD1BWP30P140)                   0.00       0.15 f
+  u27/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[9] (net)                1         0.00       0.16 r
+  b_inst[9] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[8] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u26/I (INVD1BWP30P140)                   0.00       0.15 f
+  u26/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[8] (net)                1         0.00       0.16 r
+  b_inst[8] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[7] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u25/I (INVD1BWP30P140)                   0.00       0.15 f
+  u25/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[7] (net)                1         0.00       0.16 r
+  b_inst[7] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[6] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u24/I (INVD1BWP30P140)                   0.00       0.15 f
+  u24/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[6] (net)                1         0.00       0.16 r
+  b_inst[6] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[5] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u23/I (INVD1BWP30P140)                   0.00       0.15 f
+  u23/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[5] (net)                1         0.00       0.16 r
+  b_inst[5] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[4] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u22/I (INVD1BWP30P140)                   0.00       0.15 f
+  u22/ZN (INVD1BWP30P140)                  0.01       0.16 r
+  b_inst[4] (net)                1         0.00       0.16 r
+  b_inst[4] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+  Startpoint: inst_a[7] (input port clocked by ext_clk_virt)
+  Endpoint: b_inst[2] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  recip_fake         ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 f
+  inst_a[7] (in)                           0.00       0.00 f
+  inst_a[7] (net)                2         0.00       0.00 f
+  u16/A4 (NR4D0BWP30P140)                  0.00       0.00 f
+  u16/ZN (NR4D0BWP30P140)                  0.02       0.02 r
+  n3 (net)                       1         0.00       0.02 r
+  u5/A2 (ND2D1BWP30P140)                   0.00       0.02 r
+  u5/ZN (ND2D1BWP30P140)                   0.01       0.03 f
+  n5 (net)                       1         0.00       0.03 f
+  u17/A1 (NR3D0BWP30P140)                  0.00       0.03 f
+  u17/ZN (NR3D0BWP30P140)                  0.01       0.04 r
+  n6 (net)                       1         0.00       0.04 r
+  u18/B (AOI31D1BWP30P140)                 0.00       0.04 r
+  u18/ZN (AOI31D1BWP30P140)                0.01       0.05 f
+  n7 (net)                       1         0.00       0.05 f
+  u19/C (AOI221D1BWP30P140)                0.00       0.05 f
+  u19/ZN (AOI221D1BWP30P140)               0.03       0.08 r
+  n10 (net)                      1         0.00       0.08 r
+  u20/C (OAI211D1BWP30P140)                0.00       0.08 r
+  u20/ZN (OAI211D1BWP30P140)               0.02       0.10 f
+  n14 (net)                      2         0.00       0.10 f
+  u21/B2 (INR3D0BWP30P140)                 0.00       0.10 f
+  u21/ZN (INR3D0BWP30P140)                 0.02       0.12 r
+  b_inst[3] (net)                2         0.00       0.12 r
+  u8/I (INVD1BWP30P140)                    0.00       0.12 r
+  u8/ZN (INVD1BWP30P140)                   0.03       0.15 f
+  n13 (net)                     13         0.00       0.15 f
+  u9/I (INVD1BWP30P140)                    0.00       0.15 f
+  u9/ZN (INVD1BWP30P140)                   0.01       0.16 r
+  b_inst[2] (net)                1         0.00       0.16 r
+  b_inst[2] (out)                          0.00       0.16 r
+  data arrival time                                   0.16
+
+  clock ext_clk_virt (rise edge)           1.25       1.25
+  clock network delay (ideal)              0.00       1.25
+  output external delay                    0.00       1.25
+  data required time                                  1.25
+  -----------------------------------------------------------
+  data required time                                  1.25
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         1.09
+
+
+1
+ 
+****************************************
+Report : clocks
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+ext_clk_virt     1.25   {0 0.625}                     {}
+--------------------------------------------------------------------------------
+1
+ 
+****************************************
+Report : timing_requirements
+        -attributes
+Design : recip_fake
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:58:16 2024
+****************************************
+
+1

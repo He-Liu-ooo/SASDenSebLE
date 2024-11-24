@@ -1,0 +1,6 @@
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_vector.sv
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/add_mul_acc_wrap.sv
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/int24add.sv
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/int8add.sv
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/int8mul.sv
+/home/hel19/workspace/ICCAD2024/circuits/sparse_engine/rtl/test/tb_add_mul_acc_vector.sv

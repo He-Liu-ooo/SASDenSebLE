@@ -1,0 +1,4 @@
+/home/hel19/workspace/ICCAD2024/circuits/mac/rtl/adder_tree.sv
+/home/hel19/workspace/ICCAD2024/circuits/mac/rtl/adder_tree_vector.sv
+/home/hel19/workspace/ICCAD2024/circuits/mac/rtl/adder_tree_wrap.sv
+/home/hel19/workspace/ICCAD2024/circuits/mac/rtl/test/tb_adder_tree_vector.sv

@@ -1,0 +1,6 @@
+./tb_array.sv
+../array.sv
+../vector.sv
+../pe_wrap.sv
+../pe_core.sv
+../mul.sv

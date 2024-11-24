@@ -1,0 +1,142 @@
+Error: Library Compiler executable path is not set. (PT-063)
+
+                                 PrimeTime (R)
+
+              Version Q-2019.12-SP5-3 for linux64 - Mar 01, 2021 
+
+                    Copyright (c) 1988 - 2021 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+set DESIGN_NAME "array_int"
+array_int
+set stdCell_path "/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a"
+/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a
+lappend search_path $stdCell_path
+/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a
+set target_library "tcbn28hpcplusbwp30p140tt0p9v25c.db"
+tcbn28hpcplusbwp30p140tt0p9v25c.db
+# add sram libs to additional_link_lib_files when using them
+# set_app_var link_library "* $target_library $additional_link_lib_files $ synthetic_library"
+set_app_var link_library "* $target_library "
+* tcbn28hpcplusbwp30p140tt0p9v25c.db 
+# Designware
+lappend synlib_wait_for_design_license "DesignWare-Foundation"
+DesignWare-Foundation
+# Wire Load models
+lappend link_library "/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db"
+* tcbn28hpcplusbwp30p140tt0p9v25c.db /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db
+read_verilog /home/hel19/workspace/ICCAD2024/circuits/mac/syn/array_int/syn_rtl/array_int.mapped.v
+1
+current_design array_int
+Information: current_design won't return any data before link (DES-071)
+link
+Loading verilog file '/home/hel19/workspace/ICCAD2024/circuits/mac/syn/array_int/syn_rtl/array_int.mapped.v'
+Loading db file '/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db'
+Linking design array_int...
+Information: Removing 545 unneeded designs..... (LNK-034)
+Information: 1031 (97.82%) library cells are unused in library tcbn28hpcplusbwp30p140tt0p9v25c..... (LNK-045)
+Information: total 1031 library cells are unused (LNK-046)
+Design 'array_int' was successfully linked.
+Information: There are 59879 leaf cells, ports, hiers and 84313 nets in the design (LNK-047)
+1
+read_sdc /home/hel19/workspace/ICCAD2024/circuits/mac/syn/array_int/sdc/array_int.mapped.sdc
+
+Reading SDC version 2.1...
+1
+1
+set power_enable_analysis TRUE
+Information: Checked out license 'PrimePower' (PT-019)
+TRUE
+check_timing
+Information: Using automatic max wire load selection group 'WireAreaForZero'. (ENV-003)
+Information: Using automatic min wire load selection group 'WireAreaForZero'. (ENV-003)
+Information: Building multi voltage information for entire design. (MV-022)
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+Information: Checking 'no_input_delay'.
+Information: Checking 'no_driving_cell'.
+Information: Checking 'unconstrained_endpoints'.
+Information: Checking 'unexpandable_clocks'.
+Information: Checking 'latch_fanout'.
+Information: Checking 'no_clock'.
+Information: Checking 'partial_input_delay'.
+Information: Checking 'generic'.
+Information: Checking 'loops'.
+Information: Checking 'generated_clocks'.
+Information: Checking 'pulse_clock_non_pulse_clock_merge'.
+Information: Checking 'pll_configuration'.
+check_timing succeeded.
+1
+update_timing
+1
+check_power
+Information: Checking 'out_of_table_range'.
+Warning: There are 14275 out_of_range ramps.
+Warning: There are 384 out_of_range loads.
+Information: Checking 'missing_table'.
+Information: Checking 'missing_function'.
+0
+update_power
+Warning: Neither event file or switching activity data present for power estimation. The command will propagate switching activity values for power calculation.  (PWR-246)
+Information: Running switching activity propagation with 4 threads!
+Information: Running averaged power analysis... (PWR-601)
+Information: Running power calculation with 4 threads. (PWR-602)
+1
+# report_power > /home/zhangsy/IC2023_TAPE_OUT/pt/my_chip/without_vcd.power.rpt 
+set power_analysis_mode time_based
+Information: Switched to Time_based power analysis mode.
+             Activity data, power analysis options and results are reset.
+             Please provide activity data for analysis in the current mode.
+time_based
+read_vcd /home/hel19/workspace/ICCAD2024/circuits/mac/rtl/test/array_int_qk.vcd -rtl -time {50 145} -strip_path tb_array_int/array_int_i
+
+======================================================================
+Summary:
+Total number of nets = 69733
+Number of annotated nets = 3 (0.00%)
+Total number of leaf cells = 54577
+Number of fully annotated leaf cells = 0 (0.00%)
+======================================================================
+
+Information: Total number of synthesis invariant points = 13332 , annotated synthesis invariant points = 3, annotation_ratio = 0.02%
+1
+# report_switching_activity -list_not_annotated > /home/zhangsy/IC2023_TAPE_OUT/pt/my_chip/list_not_annotated.rpt
+check_power
+Information: Checking 'out_of_table_range'.
+Warning: There are 14275 out_of_range ramps.
+Warning: There are 384 out_of_range loads.
+Information: Checking 'missing_table'.
+Information: Checking 'missing_function'.
+0
+update_power
+Information: Clock clk1 is selected as the reference clock for cycle accurate peak power analysis of the current design. (PWR-280)
+Information: Clock clk1 is selected as the reference clock for cycle accurate peak power analysis of the current design. (PWR-280)
+Information: Running time_based power analysis... (PWR-601)
+Information: Reading vcd file '/home/hel19/workspace/ICCAD2024/circuits/mac/rtl/test/array_int_qk.vcd'
+Information: The waveform options are:
+		File name:	primetime_px.fsdb
+		File format:	fsdb
+		Time interval:	1.25ns
+		Hierarchical level:	all
+
+Information: Power analysis is running, please wait ...
+
+Information: analysis is done for time window (50ns - 145ns)
+
+Information: Total simulation time = 95.000000 ns
+1
+report_power > ./array_int_qk.rpt
+Information: Defining new variable 'synlib_wait_for_design_license'. (CMD-041)
+Information: Defining new variable 'DESIGN_NAME'. (CMD-041)
+Information: Defining new variable 'stdCell_path'. (CMD-041)
+pt_shell> quit
+
+Timing updates: 1 (1 implicit, 0 explicit) (0 incremental, 1 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 1598.67 MB
+CPU usage for this session: 42 seconds 
+Elapsed time for this session: 216 seconds
+Diagnostics summary: 1 error, 2 warnings, 17 informationals
+
+Thank you for using pt_shell!

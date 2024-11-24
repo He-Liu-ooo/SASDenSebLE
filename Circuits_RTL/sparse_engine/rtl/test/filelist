@@ -1,0 +1,6 @@
+./tb_add_mul_acc_vector.sv
+../add_mul_acc_vector.sv
+../add_mul_acc_wrap.sv
+../int8add.sv
+../int24add.sv
+../int8mul.sv

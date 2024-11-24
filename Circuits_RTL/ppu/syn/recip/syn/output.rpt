@@ -1,0 +1,596 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+              Version P-2019.03-SP5-6 for linux64 - Aug 20, 2020 
+
+                    Copyright (c) 1988 - 2020 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+#****SAIF-******************************************************************
+# Set the design paths
+#**********************************************************************
+set DESIGN_NAME "recip"
+recip
+set HIER_DESIGNS ""
+source -echo -verbose rtl_source_files.tcl
+################################################################################
+# Define rtl search paths
+################################################################################
+# Network on Chip (NOC)
+append RTL_SEARCH_PATHS "/home/hel19/workspace/ICCAD2024/circuits/ppu/rtl/"
+/home/hel19/workspace/ICCAD2024/circuits/ppu/rtl/
+# append RTL_SEARCH_PATHS " /home/zhangsy/IC2023_CHIP_RTL/ISSCC24/src/..."
+################################################################################
+# Define rtl files
+################################################################################
+# Network on Chip (NOC)
+append RTL_SOURCE_FILES " recip.sv"
+ recip.sv
+append RTL_SOURCE_FILES " /home/shuyuan-19/sim_ver/DW_inv_sqrt.v"
+ recip.sv /home/shuyuan-19/sim_ver/DW_inv_sqrt.v
+ recip.sv /home/shuyuan-19/sim_ver/DW_inv_sqrt.v
+set netList_path "../syn_rtl"
+../syn_rtl
+set sdc_path "../sdc"
+../sdc
+set log_path "../report"
+../report
+lappend search_path $RTL_SEARCH_PATHS
+. /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/syn_ver /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/sim_ver /home/hel19/workspace/ICCAD2024/circuits/ppu/rtl/
+#foreach design $(HIER_DESIGNS) {
+#     lappend search_path /home/zhangsy/...
+#}
+################################################################################
+# environment setup
+###############################################################################
+source setup_env.tcl
+Information: Variable 'hdlin_report_inferred_modules' has been consolidated under the variable 'hdlin_reporting_level'. (INFO-108)
+Information: Use of Variable 'hdlin_report_inferred_modules' is not recommended. This variable will be obsolete in a future release. (INFO-101)
+hdlin_while_loop_iterations = "4096"
+hdlin_while_loop_iterations = "4096"
+################################################################################
+# library setup
+################################################################################
+set stdCell_path "/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a"
+/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a
+# set sram_sp_1024x32_path 
+# set sram_sp_4096x128_path 
+# set sram_dp_128x128_path 
+# set pad_path 
+# set cima_path
+lappend search_path $stdCell_path
+. /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/syn_ver /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/dw/sim_ver /home/hel19/workspace/ICCAD2024/circuits/ppu/rtl/ /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a
+# lappend search_path $sram_sp_1024x32_path
+# lappend search_path $sram_sp_4096x128_path
+# lappend search_path $sram_dp_128x128_path
+# lappend search_path $pad_path
+# lappend search_path $cima_path
+set_app_var target_library "tcbn28hpcplusbwp30p140tt0p9v25c.db"
+tcbn28hpcplusbwp30p140tt0p9v25c.db
+set_app_var synthetic_library "dw_foundation.sldb"
+dw_foundation.sldb
+# set additional_link_lib_files 
+# add sram libs to additional_link_lib_files when using them
+# set_app_var link_library "* $target_library $additional_link_lib_files $ synthetic_library"
+set_app_var link_library "* $target_library $synthetic_library"
+* tcbn28hpcplusbwp30p140tt0p9v25c.db dw_foundation.sldb
+# Designware
+lappend synlib_wait_for_design_license "DesignWare-Foundation"
+DesignWare-Foundation
+# Wire Load models
+# lappend link_library "/thu-bloor/common/"
+# Cells dont use
+source -echo -verbose cell_dont_use.tcl
+# NOTE: Shuyuan: This general don't use setting is according to TSMC 28nm standard library user guide
+#       <RN_TCBN28HPCPLUSBWP30P140_190A.pdf> "Chapter 16 Don't use Recommendations"
+# dont use boundary cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/BOUNDARY*]
+Loading db file '/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db'
+Loading db file '/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/dw_foundation.sldb'
+1
+# dont use delay cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/DEL*]
+1
+# dont use Tap cell
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/TAPCELLBWP30P140]
+1
+# dont use clock cells 
+# set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/*CK*]
+# dont use filler cells and part of ECO cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/*FILL*]
+1
+# dont use multi-voltage cells
+# set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/ISO*]
+# set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/LVL*]
+# dont use ECO cells
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GA*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GBUFF*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GDC*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GDF*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GINV*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GMUX*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GND*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GNR*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GOA*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GOR*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GSDF*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GTIE*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GXNR*]
+1
+set_dont_use [get_lib_cell tcbn28hpcplusbwp30p140tt0p9v25c/GXOR*]
+1
+# set_dont_use {# tcbn28hpcplusbwp30p140tt0p9v25c/BOUNDARY*
+################################################################################
+# read RTL
+################################################################################
+set_app_var hdlin_enable_hier_map true
+true
+analyze -format sverilog ${RTL_SOURCE_FILES}
+Running PRESTO HDLC
+Compiling source file /home/hel19/workspace/ICCAD2024/circuits/ppu/rtl/recip.sv
+Compiling source file /home/shuyuan-19/sim_ver/DW_inv_sqrt.v
+Presto compilation completed successfully.
+1
+elaborate ${DESIGN_NAME}
+Loading db file '/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/gtech.db'
+Loading db file '/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/standard.sldb'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully. (recip)
+Elaborated 1 design.
+Current design is now 'recip'.
+1
+foreach design ${HIER_DESIGNS} {
+    if {[filter [get_designs -quiet *] "@hdl_template == $design"] != ""} {
+        remove_design -hierarchy [filter [get_designs -quiet *] "@hdl_template == $design"]
+    }
+}
+write -f verilog -hier -output "${netList_path}/${DESIGN_NAME}_interm.sv"
+Writing verilog file '/home/hel19/workspace/ICCAD2024/circuits/ppu/syn/recip/syn_rtl/recip_interm.sv'.
+1
+# foreach design ${HIER_DESIGNS} {
+#     # read_verilog ${design}.mapped.v
+#     read_ddc ${design}.mapped.doc
+#}
+set_verification_top
+1
+set_app_var link_portname_allow_period_to_match_underscore true
+true
+set_app_var link_portname_allow_square_bracket_to_match_underscore true
+true
+# Set the name of the report file
+set rpt_file "${DESIGN_NAME}.rpt"
+recip.rpt
+################################################################################
+# Link designs
+################################################################################
+current_design ${DESIGN_NAME}
+Current design is 'recip'.
+{recip}
+link
+
+  Linking design 'recip'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  recip                       /home/hel19/workspace/ICCAD2024/circuits/ppu/syn/recip/syn/recip.db
+  tcbn28hpcplusbwp30p140tt0p9v25c (library) /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db
+  dw_foundation.sldb (library) /usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/libraries/syn/dw_foundation.sldb
+
+1
+list_designs -show_file
+
+/home/hel19/workspace/ICCAD2024/circuits/ppu/syn/recip/syn/recip.db
+recip (*)
+1
+################################################################################
+# Don't optimize ${HIER_DESIGNS}
+################################################################################
+if {${HIER_DESIGNS} != ""} {
+ set_dont_touch [get_designs ${HER_DESIGNS}]
+
+ set_boundary_optimization ${HIER_DESIGNS} false
+ set_app_var compilel_preserve_subdesign_interfaces true
+ set_app_var compile_enable_constant_propagation_with_no_boundary_opt false
+}
+################################################################################
+# Timing and physical constraints
+################################################################################
+source -echo -verbose ${DESIGN_NAME}.constraints.tcl
+# generate clocks
+#create_clock -name clk1 -period 10 -waveform {0 5} clk_p
+#set_input_delay 2.5 -clock clk1 -max [all_inputs]
+#set_input_delay 1 -clock clk1 -min [all_inputs]
+#set_output_delay 2.5 -clock clk1 [all_outputs]
+set T_CLKV_PER   1.25
+1.25
+# set T_CLKV_PER   2.5
+set T_CLKV_RISE  0
+0
+set T_CLKV_FALL  [expr $T_CLKV_PER/2]
+0.625
+create_clock -period $T_CLKV_PER -name ext_clk_virt
+Warning: Creating virtual clock named 'ext_clk_virt' with no sources. (UID-348)
+1
+set_input_delay 0 -clock ext_clk_virt -max [all_inputs]
+1
+set_input_delay 0 -clock ext_clk_virt -min [all_inputs]
+1
+set_output_delay 0 -clock ext_clk_virt [all_outputs]
+1
+1
+identify_clock_gating
+Information: Starting design-scoped clock gating circuitry identification (PWR-876)
+Information: No gating element has been automatically identified (PWR-878)
+0
+report_clock_gating -multi_stage -nosplit > ${log_path}/${DESIGN_NAME}.instaniated_clock_gates.rpt
+# set_perserver_clock_gate [get_cells -hierarchical -filter "@ref_name =~ POSTING*"]
+set_fix_multiple_port_nets -all -buffer_constants
+1
+check_design
+1
+uniquify
+1
+################################################################################
+# compile setup
+################################################################################
+source setup_compile.tcl
+Information: Command 'set_max_leakage_power' is obsolete and is being ignored. (INFO-102)
+Information: Command 'set_max_dynamic_power' is obsolete and is being ignored. (INFO-102)
+Information: Variable 'compile_sequential_area_recovery' is obsolete and is being ignored. (INFO-100)
+Information: Variable 'compile_new_boolean_structure' is obsolete and is being ignored. (INFO-100)
+Information: Command 'set_resource_allocation' does not have any effect in compile_ultra. (INFO-106)
+Information: Command 'set_resource_implementation' is obsolete and is being ignored. (INFO-102)
+1
+# disable register merging
+set_app_var compile_enable_register_merging false
+false
+print_variable_group compile
+auto_wire_load_selection  = "true"
+compile_assume_fully_decoded_three_state_busses = "false"
+compile_checkpoint_phases = "false"
+compile_cpu_limit         = "0.0"
+compile_create_wire_load_table = "false"
+compile_delete_unloaded_sequential_cells = "true"
+compile_disable_hierarchical_inverter_opt = "false"
+compile_dont_touch_annotated_cell_during_inplace_opt = "false"
+compile_enable_constant_propagation_with_no_boundary_opt = "true"
+compile_fix_cell_degradation = "false"
+compile_implementation_selection = "true"
+compile_instance_name_prefix = "U"
+compile_instance_name_suffix = ""
+compile_log_format        = "  %elap_time %area %wns %tns %drc %endpoint"
+compile_negative_logic_methodology = "false"
+compile_no_new_cells_at_top_level = "false"
+compile_preserve_subdesign_interfaces = "false"
+compile_retime_license_behavior = "wait"
+compile_seqmap_no_scan_cell = "true"
+compile_top_acs_partition = "false"
+compile_top_all_paths     = "false"
+compile_update_annotated_delays_during_inplace_opt = "true"
+compile_use_low_timing_effort = "false"
+default_port_connection_class = "universal"
+dont_touch_nets_with_size_only_cells = "false"
+enable_recovery_removal_arcs = "false"
+port_complement_naming_style = "%s_BAR"
+reoptimize_design_changed_list_file_name = ""
+rtl_load_resistance_factor = "0.0"
+1
+set_host_options -max_cores 16
+1
+################################################################################
+# compile
+################################################################################
+compile_ultra -no_autoungroup -no_seq_output_inversion -gate_clock
+Information: Performing power optimization. (PWR-850)
+Analyzing: "/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db"
+Library analysis succeeded.
+Information: Running optimization using a maximum of 16 cores. (OPT-1500)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | P-2019.03-DWBB_201903.4 |     *     |
+| Licensed DW Building Blocks        | P-2019.03-DWBB_201903.4 |     *     |
+============================================================================
+
+  Simplifying Design 'recip'
+Information: Performing clock-gating with positive edge logic: 'integrated' and negative edge logic: 'integrated'. (PWR-1047)
+
+Loaded alib file './alib-52/tcbn28hpcplusbwp30p140tt0p9v25c.db.alib'
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'recip'
+ Implement Synthetic for 'recip'.
+  Processing 'recip_DW_inv_sqrt_J1_0'
+  Processing 'recip_DW01_mux_any_J1_0'
+  Processing 'recip_DW01_mux_any_J1_1'
+  Processing 'recip_DW01_mux_any_J1_2'
+  Processing 'recip_DW01_mux_any_J1_3'
+  Processing 'recip_DW01_mux_any_J1_4'
+  Processing 'recip_DW01_mux_any_J1_5'
+Information: Added key list 'DesignWare' to design 'recip'. (DDB-72)
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'TIELBWP30P140' in the library 'tcbn28hpcplusbwp30p140tt0p9v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'TIEHBWP30P140' in the library 'tcbn28hpcplusbwp30p140tt0p9v25c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Skipping clock gating on design recip, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_84J1_128_5153_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_83J1_127_9249_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_82J1_126_9795_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_81J1_125_3924_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_80J1_124_1603_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_79J1_123_3427_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DP_OP_78J1_122_9481_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_mux_any_J1_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_mux_any_J1_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_mux_any_J1_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_mux_any_J1_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_mux_any_J1_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_mux_any_J1_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_add_J1_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_add_J1_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design recip_DW01_add_J1_1, since there are no registers. (PWR-806)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:13     842.6      0.22       0.3       0.0                           4626.8750
+  Mapping 'recip_DP_OP_78J1_122_9481_0'
+    0:00:13    1072.3      0.19       0.2       0.0                           6278.9199
+    0:00:13    1086.9      0.15       0.1       0.0                           6414.3940
+  Mapping 'recip_DP_OP_79J1_123_3427_0'
+    0:00:13    1301.3      0.17       0.2       0.0                           8009.1890
+    0:00:13    1307.6      0.14       0.1       0.0                           8017.1284
+  Mapping 'recip_DP_OP_80J1_124_1603_2'
+    0:00:14    1571.0      0.16       0.2       0.0                           9975.9141
+    0:00:14    1566.1      0.13       0.1       0.0                           9921.2842
+  Mapping 'recip_DP_OP_81J1_125_3924_0'
+  Mapping 'recip_DP_OP_82J1_126_9795_2'
+  Mapping 'recip_DP_OP_83J1_127_9249_0'
+  Mapping 'recip_DP_OP_84J1_128_5153_0'
+  Mapping 'recip_DW01_add_13'
+    0:00:14    2188.9      0.00       0.0       0.0                           14658.5059
+    0:00:14    2188.9      0.00       0.0       0.0                           14658.5059
+    0:00:15    2188.9      0.00       0.0       0.0                           14658.5059
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:16    1746.5      0.00       0.0       0.0                           11176.3779
+    0:00:16    1746.5      0.00       0.0       0.0                           11176.3779
+    0:00:16    1746.5      0.00       0.0       0.0                           11176.3779
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+
+
+  Beginning Design Rule Fixing  (min_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:17    1744.6      0.00       0.0       0.0                           11163.1299
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+  Global Optimization (Phase 41)
+  Global Optimization (Phase 42)
+  Global Optimization (Phase 43)
+  Global Optimization (Phase 44)
+  Global Optimization (Phase 45)
+  Global Optimization (Phase 46)
+  Global Optimization (Phase 47)
+  Global Optimization (Phase 48)
+    0:00:17     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:17     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:17     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+    0:00:18     970.5      0.00       0.0       0.0                           5392.8896
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:18     970.5      0.00       0.0       0.0                           5397.7773
+    0:00:18     741.9      0.00       0.0       0.0                           3885.9812
+    0:00:18     741.9      0.00       0.0       0.0                           3885.9812
+    0:00:18     741.9      0.00       0.0       0.0                           3885.9812
+    0:00:19     741.9      0.00       0.0       0.0                           3885.9812
+    0:00:19     738.7      0.00       0.0       0.0                           3853.0054
+    0:00:19     738.7      0.00       0.0       0.0                           3853.0054
+    0:00:19     738.7      0.00       0.0       0.0                           3853.0054
+    0:00:19     738.7      0.00       0.0       0.0                           3853.0054
+    0:00:19     738.7      0.00       0.0       0.0                           3853.0054
+    0:00:19     738.7      0.00       0.0       0.0                           3853.0054
+    0:00:19     717.7      0.00       0.0       0.0                           3671.6260
+Loading db file '/thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+1
+set_app_var uniquify_naming_style "${DESIGN_NAME}_%s_%d"
+recip_%s_%d
+uniquify -force
+1
+change_names -rules verilog -hier
+1
+################################################################################
+# generate constraints file
+################################################################################
+# write_sdc "${sdc_path}/${DESIGN_NAME}.sdc" -version 1.7
+write_sdc -nosplit ${sdc_path}/${DESIGN_NAME}.mapped.sdc
+1
+update_timing
+Information: Updating design information... (UID-85)
+1
+################################################################################
+# generate reports
+################################################################################
+report_clock_gating -multi_stage -nosplit > ${log_path}/${DESIGN_NAME}.instaniated_clock_gates.rpt
+source report.tcl
+################################################################################
+# generate output netlist
+################################################################################
+# Hongyang: do not remove design for the initial DC run
+# remove_design -hierarchy [get_designs -quiet ${HIER_DESIGNS}]
+write -f verilog -hier -output "${netList_path}/${DESIGN_NAME}.mapped.v"
+Writing verilog file '/home/hel19/workspace/ICCAD2024/circuits/ppu/syn/recip/syn_rtl/recip.mapped.v'.
+1
+write -f ddc -hier -output "${netList_path}/${DESIGN_NAME}.mapped.ddc"
+Writing ddc file '../syn_rtl/recip.mapped.ddc'.
+1
+report_timing_requirements
+ 
+****************************************
+Report : timing_requirements
+        -attributes
+Design : recip
+Version: P-2019.03-SP5-6
+Date   : Tue Apr 30 21:56:44 2024
+****************************************
+
+1
+# Hongyang: Create block abstraction for future synthesis 
+# create_block_abstraction
+# write -f ddc -hier -output "${netList_path}/${DESIGN_NAME}.abstract.ddc"
+exit
+
+Thank you...

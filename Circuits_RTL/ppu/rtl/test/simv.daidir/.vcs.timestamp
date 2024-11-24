@@ -1,0 +1,108 @@
+0 
+36
++itf+/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/vcsdp_lite.tab
++notimingcheck
++v2k
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvirsim.so /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/liberrorinf.so /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libsnpsmalloc.so /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12/share/PLI/VCS/LINUX64/pli.a -ldl
+-Mupdate
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/include
+-P
+-Xufe=2steps
+-debug_access+all
+-debug_region+cell
+-f filelist
+-fsdb
+-full64
+-gen_obj
+-kdb
+-picarchive
+-sverilog
+/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/bin/vcs1
+/usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12/share/PLI/VCS/LINUX64/verdi.tab
+filelist
+53
+_CE_M=
+_CE_CONDA=
+XDG_SESSION_ID=1433
+XDG_RUNTIME_DIR=/run/user/1103
+XDG_DATA_DIRS=/home/hel19/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+VSCODE_IPC_HOOK_CLI=/run/user/1103/vscode-ipc-9a0421a9-c2e9-4504-8252-fa00f3749c81.sock
+VSCODE_GIT_IPC_HANDLE=/run/user/1103/vscode-git-2de8990f09.sock
+VSCODE_GIT_ASKPASS_NODE=/home/hel19/.vscode-server/cli/servers/Stable-e170252f762678dec6ca2cc69aba1570769a5d39/server/node
+VSCODE_GIT_ASKPASS_MAIN=/home/hel19/.vscode-server/cli/servers/Stable-e170252f762678dec6ca2cc69aba1570769a5d39/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VMR_MODE_FLAG=64
+VERDI_HOME=/usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64
+TERM_PROGRAM_VERSION=1.88.1
+TERM_PROGRAM=vscode
+SYSTEMC_HOME=/home/hel19/workspace/systemc
+SYNTHESIS_HOME=/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6
+SYNOPSYS_INSTALLER_HOME=/usr/local/bin/Synopsys/installer/v5.6
+SYNOPSYS_HOME=/usr/local/bin/Synopsys
+SSL_CERT_FILE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
+SSL_CERT_DIR=/etc/pki/tls/certs
+SSH_CONNECTION=101.6.70.1 3418 101.6.65.63 22
+SSH_CLIENT=101.6.70.1 3418 22
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPSPATH=/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/bin
+SELINUX_USE_CURRENT_RANGE=
+SELINUX_ROLE_REQUESTED=
+SELINUX_LEVEL_REQUESTED=
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+QT_GRAPHICSSYSTEM_CHECKED=1
+QTLIB=/usr/lib64/qt-3.3/lib
+QTINC=/usr/lib64/qt-3.3/include
+QTDIR=/usr/lib64/qt-3.3
+OVA_UUM=0
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+ICV_HOME_DIR=/usr/local/bin/Synopsys/icvalidator/Q-2019.12-SP3-9
+HISTCONTROL=ignoredups
+GIT_ASKPASS=/home/hel19/.vscode-server/cli/servers/Stable-e170252f762678dec6ca2cc69aba1570769a5d39/server/extensions/git/dist/askpass.sh
+DVE=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/gui/dve
+CONDA_SHLVL=0
+CONDA_PYTHON_EXE=/opt/anaconda3/bin/python
+CONDA_EXE=/opt/anaconda3/bin/conda
+COLORTERM=truecolor
+CMAKE_HOME=/home/hel19/local/cmake-3.28.1
+0
+7
+1691843477 /home/shuyuan-19/sim_ver/DW_inv_sqrt.v
+1714388103 ../recip.sv
+1714388154 ../recip_wrap.sv
+1714735170 ./tb_recip_wrap.sv
+1714567491 filelist
+1615804056 /usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12/share/PLI/VCS/LINUX64/verdi.tab
+1615871753 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/vcsdp_lite.tab
+4
+1615872913 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvirsim.so
+1615872523 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/liberrorinf.so
+1615872470 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libsnpsmalloc.so
+1615872519 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvfs.so
+1714735179 simv.daidir
+-1 partitionlib

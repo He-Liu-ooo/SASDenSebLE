@@ -1,0 +1,3 @@
+./tb_int32add.sv
+../int32add_wrap.sv
+../int32add.sv

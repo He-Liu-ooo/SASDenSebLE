@@ -1,0 +1,36 @@
+ 
+****************************************
+Report : clock_gating
+        -multi_stage
+        -nosplit
+Design : int32sel_add_vector
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 11:29:02 2024
+****************************************
+
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------
+          |    Number of Clock gating elements    |       16         |
+          |                                       |                  |
+          |    Number of Gated registers          |  4992 (100.00%)  |
+          |                                       |                  |
+          |    Number of Ungated registers        |     0 (0.00%)    |
+          |                                       |                  |
+          |    Total number of registers          |     4992         |
+          |                                       |                  |
+          |    Number of multi-stage clock gates  |        0         |
+          |                                       |                  |
+          |    Average multi-stage fanout         |        -         |
+          |                                       |                  |
+          |    Number of gated cells              |     4992         |
+          |                                       |                  |
+          |    Maximum number of stages           |        1         |
+          |                                       |                  |
+          |    Average number of stages           |        1.0       |
+          ------------------------------------------------------------
+
+
+
+1

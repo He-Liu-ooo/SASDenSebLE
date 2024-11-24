@@ -1,0 +1,2649 @@
+1
+ 
+****************************************
+Report : area
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp30p140tt0p9v25c (File: /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db)
+
+Number of ports:                          122
+Number of nets:                           175
+Number of cells:                           77
+Number of combinational cells:             77
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          1
+Number of references:                       6
+
+Combinational area:                 41.328000
+Buf/Inv area:                        0.252000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    41.328000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------
+mux4                                41.3280    100.0   41.3280     0.0000  0.0000  mux4
+--------------------------------  ---------  -------  --------  ---------  ------  ---------
+Total                                                  41.3280     0.0000  0.0000
+
+1
+ 
+****************************************
+Report : design
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Design allows ideal nets on clock nets.
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp30p140tt0p9v25c (File: /thu-bloor/common/ICdesign/libraries/TSMC/28nm/HPCPlus/tcbn28hpcplusbwp30p140_190a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c.db)
+
+Local Link Library:
+
+    {tcbn28hpcplusbwp30p140tt0p9v25c.db}
+
+Flip-Flop Types:
+
+    No flip-flop types specified.
+
+Latch Types:
+
+    No latch types specified.
+
+Operating Conditions:
+
+
+    Operating Condition Name : tt0p9v25c
+    Library : tcbn28hpcplusbwp30p140tt0p9v25c
+    Process :   1.00
+    Temperature :  25.00
+    Voltage :   0.90
+    Interconnect Model : balanced_tree
+
+Wire Loading Model:
+
+    Selected automatically from the total cell area.
+
+Name           :   ZeroWireload
+Location       :   tcbn28hpcplusbwp30p140tt0p9v25c
+Resistance     :   1e-05
+Capacitance    :   1
+Area           :   0
+Slope          :   0
+Fanout   Length   Points Average Cap Std Deviation
+--------------------------------------------------------------
+     1     0.00
+     2     0.00
+     3     0.00
+     4     0.00
+     5     0.00
+     6     0.00
+     7     0.00
+     8     0.00
+     9     0.00
+    10     0.00
+    11     0.00
+    12     0.00
+    13     0.00
+    14     0.00
+    15     0.00
+    16     0.00
+    17     0.00
+    18     0.00
+    19     0.00
+    20     0.00
+
+
+
+Wire Loading Model Mode: segmented.
+
+Timing Ranges:
+
+    No timing ranges specified.
+
+Pin Input Delays:
+
+    None specified.
+
+Pin Output Delays:
+
+    None specified.
+
+Disabled Timing Arcs:
+
+    No arcs disabled.
+
+Required Licenses:
+
+    None Required
+
+Design Parameters:
+
+    None specified.
+1
+ 
+****************************************
+Report : cell
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+u77                       NR2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u78                       INVD1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.252000  
+u79                       AN2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.504000  
+u80                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u81                       NR2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u82                       INR2D1BWP30P140 tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.504000  
+u83                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u84                       ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u85                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u86                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u87                       ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u88                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u89                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u90                       ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u91                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u92                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u93                       ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u94                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u95                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u96                       ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u97                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u98                       AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u99                       ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u100                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u101                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u102                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u103                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u104                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u105                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u106                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u107                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u108                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u109                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u110                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u111                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u112                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u113                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u114                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u115                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u116                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u117                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u118                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u119                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u120                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u121                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u122                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u123                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u124                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u125                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u126                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u127                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u128                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u129                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u130                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u131                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u132                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u133                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u134                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u135                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u136                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u137                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u138                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u139                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u140                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u141                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u142                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u143                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u144                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u145                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u146                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u147                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u148                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u149                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u150                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+u151                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u152                      AOI22D1BWP30P140
+                                          tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.630000  
+u153                      ND2D1BWP30P140  tcbn28hpcplusbwp30p140tt0p9v25c
+                                                          0.378000  
+--------------------------------------------------------------------------------
+Total 77 cells                                            41.328000
+1
+ 
+****************************************
+Report : reference
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AN2D1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.504000       1      0.504000  
+AOI22D1BWP30P140   tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.630000      48     30.240000  
+INR2D1BWP30P140    tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.504000       1      0.504000  
+INVD1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.252000       1      0.252000  
+ND2D1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.378000      24      9.072000  
+NR2D1BWP30P140     tcbn28hpcplusbwp30p140tt0p9v25c
+                                  0.378000       2      0.756000  
+-----------------------------------------------------------------------------
+Total 6 references                                     41.328000
+1
+ 
+****************************************
+Report : port
+        -verbose
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+
+                       Pin      Wire     Max     Max     Connection
+Port           Dir     Load     Load     Trans   Cap     Class      Attrs
+--------------------------------------------------------------------------------
+a0[0]          in      0.0000   0.0000   --      --      --         
+a0[1]          in      0.0000   0.0000   --      --      --         
+a0[2]          in      0.0000   0.0000   --      --      --         
+a0[3]          in      0.0000   0.0000   --      --      --         
+a0[4]          in      0.0000   0.0000   --      --      --         
+a0[5]          in      0.0000   0.0000   --      --      --         
+a0[6]          in      0.0000   0.0000   --      --      --         
+a0[7]          in      0.0000   0.0000   --      --      --         
+a0[8]          in      0.0000   0.0000   --      --      --         
+a0[9]          in      0.0000   0.0000   --      --      --         
+a0[10]         in      0.0000   0.0000   --      --      --         
+a0[11]         in      0.0000   0.0000   --      --      --         
+a0[12]         in      0.0000   0.0000   --      --      --         
+a0[13]         in      0.0000   0.0000   --      --      --         
+a0[14]         in      0.0000   0.0000   --      --      --         
+a0[15]         in      0.0000   0.0000   --      --      --         
+a0[16]         in      0.0000   0.0000   --      --      --         
+a0[17]         in      0.0000   0.0000   --      --      --         
+a0[18]         in      0.0000   0.0000   --      --      --         
+a0[19]         in      0.0000   0.0000   --      --      --         
+a0[20]         in      0.0000   0.0000   --      --      --         
+a0[21]         in      0.0000   0.0000   --      --      --         
+a0[22]         in      0.0000   0.0000   --      --      --         
+a0[23]         in      0.0000   0.0000   --      --      --         
+a1[0]          in      0.0000   0.0000   --      --      --         
+a1[1]          in      0.0000   0.0000   --      --      --         
+a1[2]          in      0.0000   0.0000   --      --      --         
+a1[3]          in      0.0000   0.0000   --      --      --         
+a1[4]          in      0.0000   0.0000   --      --      --         
+a1[5]          in      0.0000   0.0000   --      --      --         
+a1[6]          in      0.0000   0.0000   --      --      --         
+a1[7]          in      0.0000   0.0000   --      --      --         
+a1[8]          in      0.0000   0.0000   --      --      --         
+a1[9]          in      0.0000   0.0000   --      --      --         
+a1[10]         in      0.0000   0.0000   --      --      --         
+a1[11]         in      0.0000   0.0000   --      --      --         
+a1[12]         in      0.0000   0.0000   --      --      --         
+a1[13]         in      0.0000   0.0000   --      --      --         
+a1[14]         in      0.0000   0.0000   --      --      --         
+a1[15]         in      0.0000   0.0000   --      --      --         
+a1[16]         in      0.0000   0.0000   --      --      --         
+a1[17]         in      0.0000   0.0000   --      --      --         
+a1[18]         in      0.0000   0.0000   --      --      --         
+a1[19]         in      0.0000   0.0000   --      --      --         
+a1[20]         in      0.0000   0.0000   --      --      --         
+a1[21]         in      0.0000   0.0000   --      --      --         
+a1[22]         in      0.0000   0.0000   --      --      --         
+a1[23]         in      0.0000   0.0000   --      --      --         
+a2[0]          in      0.0000   0.0000   --      --      --         
+a2[1]          in      0.0000   0.0000   --      --      --         
+a2[2]          in      0.0000   0.0000   --      --      --         
+a2[3]          in      0.0000   0.0000   --      --      --         
+a2[4]          in      0.0000   0.0000   --      --      --         
+a2[5]          in      0.0000   0.0000   --      --      --         
+a2[6]          in      0.0000   0.0000   --      --      --         
+a2[7]          in      0.0000   0.0000   --      --      --         
+a2[8]          in      0.0000   0.0000   --      --      --         
+a2[9]          in      0.0000   0.0000   --      --      --         
+a2[10]         in      0.0000   0.0000   --      --      --         
+a2[11]         in      0.0000   0.0000   --      --      --         
+a2[12]         in      0.0000   0.0000   --      --      --         
+a2[13]         in      0.0000   0.0000   --      --      --         
+a2[14]         in      0.0000   0.0000   --      --      --         
+a2[15]         in      0.0000   0.0000   --      --      --         
+a2[16]         in      0.0000   0.0000   --      --      --         
+a2[17]         in      0.0000   0.0000   --      --      --         
+a2[18]         in      0.0000   0.0000   --      --      --         
+a2[19]         in      0.0000   0.0000   --      --      --         
+a2[20]         in      0.0000   0.0000   --      --      --         
+a2[21]         in      0.0000   0.0000   --      --      --         
+a2[22]         in      0.0000   0.0000   --      --      --         
+a2[23]         in      0.0000   0.0000   --      --      --         
+a3[0]          in      0.0000   0.0000   --      --      --         
+a3[1]          in      0.0000   0.0000   --      --      --         
+a3[2]          in      0.0000   0.0000   --      --      --         
+a3[3]          in      0.0000   0.0000   --      --      --         
+a3[4]          in      0.0000   0.0000   --      --      --         
+a3[5]          in      0.0000   0.0000   --      --      --         
+a3[6]          in      0.0000   0.0000   --      --      --         
+a3[7]          in      0.0000   0.0000   --      --      --         
+a3[8]          in      0.0000   0.0000   --      --      --         
+a3[9]          in      0.0000   0.0000   --      --      --         
+a3[10]         in      0.0000   0.0000   --      --      --         
+a3[11]         in      0.0000   0.0000   --      --      --         
+a3[12]         in      0.0000   0.0000   --      --      --         
+a3[13]         in      0.0000   0.0000   --      --      --         
+a3[14]         in      0.0000   0.0000   --      --      --         
+a3[15]         in      0.0000   0.0000   --      --      --         
+a3[16]         in      0.0000   0.0000   --      --      --         
+a3[17]         in      0.0000   0.0000   --      --      --         
+a3[18]         in      0.0000   0.0000   --      --      --         
+a3[19]         in      0.0000   0.0000   --      --      --         
+a3[20]         in      0.0000   0.0000   --      --      --         
+a3[21]         in      0.0000   0.0000   --      --      --         
+a3[22]         in      0.0000   0.0000   --      --      --         
+a3[23]         in      0.0000   0.0000   --      --      --         
+sel[0]         in      0.0000   0.0000   --      --      --         
+sel[1]         in      0.0000   0.0000   --      --      --         
+out[0]         out     0.0000   0.0000   --      --      --         
+out[1]         out     0.0000   0.0000   --      --      --         
+out[2]         out     0.0000   0.0000   --      --      --         
+out[3]         out     0.0000   0.0000   --      --      --         
+out[4]         out     0.0000   0.0000   --      --      --         
+out[5]         out     0.0000   0.0000   --      --      --         
+out[6]         out     0.0000   0.0000   --      --      --         
+out[7]         out     0.0000   0.0000   --      --      --         
+out[8]         out     0.0000   0.0000   --      --      --         
+out[9]         out     0.0000   0.0000   --      --      --         
+out[10]        out     0.0000   0.0000   --      --      --         
+out[11]        out     0.0000   0.0000   --      --      --         
+out[12]        out     0.0000   0.0000   --      --      --         
+out[13]        out     0.0000   0.0000   --      --      --         
+out[14]        out     0.0000   0.0000   --      --      --         
+out[15]        out     0.0000   0.0000   --      --      --         
+out[16]        out     0.0000   0.0000   --      --      --         
+out[17]        out     0.0000   0.0000   --      --      --         
+out[18]        out     0.0000   0.0000   --      --      --         
+out[19]        out     0.0000   0.0000   --      --      --         
+out[20]        out     0.0000   0.0000   --      --      --         
+out[21]        out     0.0000   0.0000   --      --      --         
+out[22]        out     0.0000   0.0000   --      --      --         
+out[23]        out     0.0000   0.0000   --      --      --         
+
+
+              External  Max             Min                Min       Min
+              Number    Wireload        Wireload           Pin       Wire
+Port          Points    Model           Model              Load      Load
+--------------------------------------------------------------------------------
+a0[0]              1      --              --              --        -- 
+a0[1]              1      --              --              --        -- 
+a0[2]              1      --              --              --        -- 
+a0[3]              1      --              --              --        -- 
+a0[4]              1      --              --              --        -- 
+a0[5]              1      --              --              --        -- 
+a0[6]              1      --              --              --        -- 
+a0[7]              1      --              --              --        -- 
+a0[8]              1      --              --              --        -- 
+a0[9]              1      --              --              --        -- 
+a0[10]             1      --              --              --        -- 
+a0[11]             1      --              --              --        -- 
+a0[12]             1      --              --              --        -- 
+a0[13]             1      --              --              --        -- 
+a0[14]             1      --              --              --        -- 
+a0[15]             1      --              --              --        -- 
+a0[16]             1      --              --              --        -- 
+a0[17]             1      --              --              --        -- 
+a0[18]             1      --              --              --        -- 
+a0[19]             1      --              --              --        -- 
+a0[20]             1      --              --              --        -- 
+a0[21]             1      --              --              --        -- 
+a0[22]             1      --              --              --        -- 
+a0[23]             1      --              --              --        -- 
+a1[0]              1      --              --              --        -- 
+a1[1]              1      --              --              --        -- 
+a1[2]              1      --              --              --        -- 
+a1[3]              1      --              --              --        -- 
+a1[4]              1      --              --              --        -- 
+a1[5]              1      --              --              --        -- 
+a1[6]              1      --              --              --        -- 
+a1[7]              1      --              --              --        -- 
+a1[8]              1      --              --              --        -- 
+a1[9]              1      --              --              --        -- 
+a1[10]             1      --              --              --        -- 
+a1[11]             1      --              --              --        -- 
+a1[12]             1      --              --              --        -- 
+a1[13]             1      --              --              --        -- 
+a1[14]             1      --              --              --        -- 
+a1[15]             1      --              --              --        -- 
+a1[16]             1      --              --              --        -- 
+a1[17]             1      --              --              --        -- 
+a1[18]             1      --              --              --        -- 
+a1[19]             1      --              --              --        -- 
+a1[20]             1      --              --              --        -- 
+a1[21]             1      --              --              --        -- 
+a1[22]             1      --              --              --        -- 
+a1[23]             1      --              --              --        -- 
+a2[0]              1      --              --              --        -- 
+a2[1]              1      --              --              --        -- 
+a2[2]              1      --              --              --        -- 
+a2[3]              1      --              --              --        -- 
+a2[4]              1      --              --              --        -- 
+a2[5]              1      --              --              --        -- 
+a2[6]              1      --              --              --        -- 
+a2[7]              1      --              --              --        -- 
+a2[8]              1      --              --              --        -- 
+a2[9]              1      --              --              --        -- 
+a2[10]             1      --              --              --        -- 
+a2[11]             1      --              --              --        -- 
+a2[12]             1      --              --              --        -- 
+a2[13]             1      --              --              --        -- 
+a2[14]             1      --              --              --        -- 
+a2[15]             1      --              --              --        -- 
+a2[16]             1      --              --              --        -- 
+a2[17]             1      --              --              --        -- 
+a2[18]             1      --              --              --        -- 
+a2[19]             1      --              --              --        -- 
+a2[20]             1      --              --              --        -- 
+a2[21]             1      --              --              --        -- 
+a2[22]             1      --              --              --        -- 
+a2[23]             1      --              --              --        -- 
+a3[0]              1      --              --              --        -- 
+a3[1]              1      --              --              --        -- 
+a3[2]              1      --              --              --        -- 
+a3[3]              1      --              --              --        -- 
+a3[4]              1      --              --              --        -- 
+a3[5]              1      --              --              --        -- 
+a3[6]              1      --              --              --        -- 
+a3[7]              1      --              --              --        -- 
+a3[8]              1      --              --              --        -- 
+a3[9]              1      --              --              --        -- 
+a3[10]             1      --              --              --        -- 
+a3[11]             1      --              --              --        -- 
+a3[12]             1      --              --              --        -- 
+a3[13]             1      --              --              --        -- 
+a3[14]             1      --              --              --        -- 
+a3[15]             1      --              --              --        -- 
+a3[16]             1      --              --              --        -- 
+a3[17]             1      --              --              --        -- 
+a3[18]             1      --              --              --        -- 
+a3[19]             1      --              --              --        -- 
+a3[20]             1      --              --              --        -- 
+a3[21]             1      --              --              --        -- 
+a3[22]             1      --              --              --        -- 
+a3[23]             1      --              --              --        -- 
+sel[0]             1      --              --              --        -- 
+sel[1]             1      --              --              --        -- 
+out[0]             1      --              --              --        -- 
+out[1]             1      --              --              --        -- 
+out[2]             1      --              --              --        -- 
+out[3]             1      --              --              --        -- 
+out[4]             1      --              --              --        -- 
+out[5]             1      --              --              --        -- 
+out[6]             1      --              --              --        -- 
+out[7]             1      --              --              --        -- 
+out[8]             1      --              --              --        -- 
+out[9]             1      --              --              --        -- 
+out[10]            1      --              --              --        -- 
+out[11]            1      --              --              --        -- 
+out[12]            1      --              --              --        -- 
+out[13]            1      --              --              --        -- 
+out[14]            1      --              --              --        -- 
+out[15]            1      --              --              --        -- 
+out[16]            1      --              --              --        -- 
+out[17]            1      --              --              --        -- 
+out[18]            1      --              --              --        -- 
+out[19]            1      --              --              --        -- 
+out[20]            1      --              --              --        -- 
+out[21]            1      --              --              --        -- 
+out[22]            1      --              --              --        -- 
+out[23]            1      --              --              --        -- 
+
+                    Input Delay
+                  Min             Max       Related   Max
+Input Port    Rise    Fall    Rise    Fall   Clock  Fanout
+--------------------------------------------------------------------------------
+a0[0]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[1]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[2]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[3]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[4]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[5]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[6]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[7]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[8]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[9]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[10]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[11]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[12]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[13]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[14]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[15]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[16]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[17]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[18]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[19]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[20]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[21]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[22]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a0[23]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[0]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[1]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[2]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[3]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[4]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[5]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[6]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[7]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[8]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[9]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[10]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[11]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[12]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[13]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[14]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[15]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[16]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[17]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[18]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[19]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[20]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[21]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[22]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a1[23]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[0]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[1]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[2]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[3]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[4]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[5]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[6]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[7]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[8]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[9]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[10]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[11]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[12]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[13]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[14]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[15]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[16]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[17]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[18]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[19]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[20]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[21]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[22]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a2[23]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[0]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[1]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[2]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[3]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[4]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[5]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[6]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[7]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[8]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[9]         0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[10]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[11]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[12]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[13]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[14]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[15]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[16]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[17]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[18]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[19]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[20]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[21]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[22]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+a3[23]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+sel[0]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+sel[1]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      --    
+
+
+               Max Drive      Min Drive      Resistance    Min    Min       Cell
+Input Port    Rise    Fall   Rise    Fall   Max     Min    Cap    Fanout    Deg
+--------------------------------------------------------------------------------
+a0[0]         --      --     --      --     --      --     --     --        -- 
+a0[1]         --      --     --      --     --      --     --     --        -- 
+a0[2]         --      --     --      --     --      --     --     --        -- 
+a0[3]         --      --     --      --     --      --     --     --        -- 
+a0[4]         --      --     --      --     --      --     --     --        -- 
+a0[5]         --      --     --      --     --      --     --     --        -- 
+a0[6]         --      --     --      --     --      --     --     --        -- 
+a0[7]         --      --     --      --     --      --     --     --        -- 
+a0[8]         --      --     --      --     --      --     --     --        -- 
+a0[9]         --      --     --      --     --      --     --     --        -- 
+a0[10]        --      --     --      --     --      --     --     --        -- 
+a0[11]        --      --     --      --     --      --     --     --        -- 
+a0[12]        --      --     --      --     --      --     --     --        -- 
+a0[13]        --      --     --      --     --      --     --     --        -- 
+a0[14]        --      --     --      --     --      --     --     --        -- 
+a0[15]        --      --     --      --     --      --     --     --        -- 
+a0[16]        --      --     --      --     --      --     --     --        -- 
+a0[17]        --      --     --      --     --      --     --     --        -- 
+a0[18]        --      --     --      --     --      --     --     --        -- 
+a0[19]        --      --     --      --     --      --     --     --        -- 
+a0[20]        --      --     --      --     --      --     --     --        -- 
+a0[21]        --      --     --      --     --      --     --     --        -- 
+a0[22]        --      --     --      --     --      --     --     --        -- 
+a0[23]        --      --     --      --     --      --     --     --        -- 
+a1[0]         --      --     --      --     --      --     --     --        -- 
+a1[1]         --      --     --      --     --      --     --     --        -- 
+a1[2]         --      --     --      --     --      --     --     --        -- 
+a1[3]         --      --     --      --     --      --     --     --        -- 
+a1[4]         --      --     --      --     --      --     --     --        -- 
+a1[5]         --      --     --      --     --      --     --     --        -- 
+a1[6]         --      --     --      --     --      --     --     --        -- 
+a1[7]         --      --     --      --     --      --     --     --        -- 
+a1[8]         --      --     --      --     --      --     --     --        -- 
+a1[9]         --      --     --      --     --      --     --     --        -- 
+a1[10]        --      --     --      --     --      --     --     --        -- 
+a1[11]        --      --     --      --     --      --     --     --        -- 
+a1[12]        --      --     --      --     --      --     --     --        -- 
+a1[13]        --      --     --      --     --      --     --     --        -- 
+a1[14]        --      --     --      --     --      --     --     --        -- 
+a1[15]        --      --     --      --     --      --     --     --        -- 
+a1[16]        --      --     --      --     --      --     --     --        -- 
+a1[17]        --      --     --      --     --      --     --     --        -- 
+a1[18]        --      --     --      --     --      --     --     --        -- 
+a1[19]        --      --     --      --     --      --     --     --        -- 
+a1[20]        --      --     --      --     --      --     --     --        -- 
+a1[21]        --      --     --      --     --      --     --     --        -- 
+a1[22]        --      --     --      --     --      --     --     --        -- 
+a1[23]        --      --     --      --     --      --     --     --        -- 
+a2[0]         --      --     --      --     --      --     --     --        -- 
+a2[1]         --      --     --      --     --      --     --     --        -- 
+a2[2]         --      --     --      --     --      --     --     --        -- 
+a2[3]         --      --     --      --     --      --     --     --        -- 
+a2[4]         --      --     --      --     --      --     --     --        -- 
+a2[5]         --      --     --      --     --      --     --     --        -- 
+a2[6]         --      --     --      --     --      --     --     --        -- 
+a2[7]         --      --     --      --     --      --     --     --        -- 
+a2[8]         --      --     --      --     --      --     --     --        -- 
+a2[9]         --      --     --      --     --      --     --     --        -- 
+a2[10]        --      --     --      --     --      --     --     --        -- 
+a2[11]        --      --     --      --     --      --     --     --        -- 
+a2[12]        --      --     --      --     --      --     --     --        -- 
+a2[13]        --      --     --      --     --      --     --     --        -- 
+a2[14]        --      --     --      --     --      --     --     --        -- 
+a2[15]        --      --     --      --     --      --     --     --        -- 
+a2[16]        --      --     --      --     --      --     --     --        -- 
+a2[17]        --      --     --      --     --      --     --     --        -- 
+a2[18]        --      --     --      --     --      --     --     --        -- 
+a2[19]        --      --     --      --     --      --     --     --        -- 
+a2[20]        --      --     --      --     --      --     --     --        -- 
+a2[21]        --      --     --      --     --      --     --     --        -- 
+a2[22]        --      --     --      --     --      --     --     --        -- 
+a2[23]        --      --     --      --     --      --     --     --        -- 
+a3[0]         --      --     --      --     --      --     --     --        -- 
+a3[1]         --      --     --      --     --      --     --     --        -- 
+a3[2]         --      --     --      --     --      --     --     --        -- 
+a3[3]         --      --     --      --     --      --     --     --        -- 
+a3[4]         --      --     --      --     --      --     --     --        -- 
+a3[5]         --      --     --      --     --      --     --     --        -- 
+a3[6]         --      --     --      --     --      --     --     --        -- 
+a3[7]         --      --     --      --     --      --     --     --        -- 
+a3[8]         --      --     --      --     --      --     --     --        -- 
+a3[9]         --      --     --      --     --      --     --     --        -- 
+a3[10]        --      --     --      --     --      --     --     --        -- 
+a3[11]        --      --     --      --     --      --     --     --        -- 
+a3[12]        --      --     --      --     --      --     --     --        -- 
+a3[13]        --      --     --      --     --      --     --     --        -- 
+a3[14]        --      --     --      --     --      --     --     --        -- 
+a3[15]        --      --     --      --     --      --     --     --        -- 
+a3[16]        --      --     --      --     --      --     --     --        -- 
+a3[17]        --      --     --      --     --      --     --     --        -- 
+a3[18]        --      --     --      --     --      --     --     --        -- 
+a3[19]        --      --     --      --     --      --     --     --        -- 
+a3[20]        --      --     --      --     --      --     --     --        -- 
+a3[21]        --      --     --      --     --      --     --     --        -- 
+a3[22]        --      --     --      --     --      --     --     --        -- 
+a3[23]        --      --     --      --     --      --     --     --        -- 
+sel[0]        --      --     --      --     --      --     --     --        -- 
+sel[1]        --      --     --      --     --      --     --     --        -- 
+
+
+               Max Tran        Min Tran
+Input Port    Rise    Fall    Rise    Fall
+--------------------------------------------------------------------------------
+a0[0]         --      --      --      -- 
+a0[1]         --      --      --      -- 
+a0[2]         --      --      --      -- 
+a0[3]         --      --      --      -- 
+a0[4]         --      --      --      -- 
+a0[5]         --      --      --      -- 
+a0[6]         --      --      --      -- 
+a0[7]         --      --      --      -- 
+a0[8]         --      --      --      -- 
+a0[9]         --      --      --      -- 
+a0[10]        --      --      --      -- 
+a0[11]        --      --      --      -- 
+a0[12]        --      --      --      -- 
+a0[13]        --      --      --      -- 
+a0[14]        --      --      --      -- 
+a0[15]        --      --      --      -- 
+a0[16]        --      --      --      -- 
+a0[17]        --      --      --      -- 
+a0[18]        --      --      --      -- 
+a0[19]        --      --      --      -- 
+a0[20]        --      --      --      -- 
+a0[21]        --      --      --      -- 
+a0[22]        --      --      --      -- 
+a0[23]        --      --      --      -- 
+a1[0]         --      --      --      -- 
+a1[1]         --      --      --      -- 
+a1[2]         --      --      --      -- 
+a1[3]         --      --      --      -- 
+a1[4]         --      --      --      -- 
+a1[5]         --      --      --      -- 
+a1[6]         --      --      --      -- 
+a1[7]         --      --      --      -- 
+a1[8]         --      --      --      -- 
+a1[9]         --      --      --      -- 
+a1[10]        --      --      --      -- 
+a1[11]        --      --      --      -- 
+a1[12]        --      --      --      -- 
+a1[13]        --      --      --      -- 
+a1[14]        --      --      --      -- 
+a1[15]        --      --      --      -- 
+a1[16]        --      --      --      -- 
+a1[17]        --      --      --      -- 
+a1[18]        --      --      --      -- 
+a1[19]        --      --      --      -- 
+a1[20]        --      --      --      -- 
+a1[21]        --      --      --      -- 
+a1[22]        --      --      --      -- 
+a1[23]        --      --      --      -- 
+a2[0]         --      --      --      -- 
+a2[1]         --      --      --      -- 
+a2[2]         --      --      --      -- 
+a2[3]         --      --      --      -- 
+a2[4]         --      --      --      -- 
+a2[5]         --      --      --      -- 
+a2[6]         --      --      --      -- 
+a2[7]         --      --      --      -- 
+a2[8]         --      --      --      -- 
+a2[9]         --      --      --      -- 
+a2[10]        --      --      --      -- 
+a2[11]        --      --      --      -- 
+a2[12]        --      --      --      -- 
+a2[13]        --      --      --      -- 
+a2[14]        --      --      --      -- 
+a2[15]        --      --      --      -- 
+a2[16]        --      --      --      -- 
+a2[17]        --      --      --      -- 
+a2[18]        --      --      --      -- 
+a2[19]        --      --      --      -- 
+a2[20]        --      --      --      -- 
+a2[21]        --      --      --      -- 
+a2[22]        --      --      --      -- 
+a2[23]        --      --      --      -- 
+a3[0]         --      --      --      -- 
+a3[1]         --      --      --      -- 
+a3[2]         --      --      --      -- 
+a3[3]         --      --      --      -- 
+a3[4]         --      --      --      -- 
+a3[5]         --      --      --      -- 
+a3[6]         --      --      --      -- 
+a3[7]         --      --      --      -- 
+a3[8]         --      --      --      -- 
+a3[9]         --      --      --      -- 
+a3[10]        --      --      --      -- 
+a3[11]        --      --      --      -- 
+a3[12]        --      --      --      -- 
+a3[13]        --      --      --      -- 
+a3[14]        --      --      --      -- 
+a3[15]        --      --      --      -- 
+a3[16]        --      --      --      -- 
+a3[17]        --      --      --      -- 
+a3[18]        --      --      --      -- 
+a3[19]        --      --      --      -- 
+a3[20]        --      --      --      -- 
+a3[21]        --      --      --      -- 
+a3[22]        --      --      --      -- 
+a3[23]        --      --      --      -- 
+sel[0]        --      --      --      -- 
+sel[1]        --      --      --      -- 
+
+
+                    Output Delay
+                  Min             Max      Related  Fanout
+Output Port   Rise    Fall    Rise    Fall  Clock     Load
+--------------------------------------------------------------------------------
+out[0]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[1]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[2]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[3]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[4]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[5]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[6]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[7]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[8]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[9]        0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[10]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[11]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[12]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[13]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[14]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[15]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[16]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[17]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[18]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[19]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[20]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[21]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[22]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+out[23]       0.00    0.00    0.00    0.00  ext_clk_virt
+                                                      0.00  
+
+1
+ 
+****************************************
+Report : isolate_ports
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+================================================================================
+Port Name     Cell Name      Inst.Name      Type      Forced Insertion
+================================================================================
+================================================================================
+1
+ 
+****************************************
+Report : net
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+Design        Wire Load Model            Library
+------------------------------------------------
+mux4                   ZeroWireload      tcbn28hpcplusbwp30p140tt0p9v25c
+
+
+Net
+ Fanout    Fanin     Load      LoadUR    LoadUF    LoadLR    LoadLF    Resist    Pins      Attr
+-----------------------------------------------------------------------------------------------
+a0[0]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[1]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[2]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[3]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[4]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[5]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[6]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[7]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[8]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[9]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[10]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[11]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[12]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[13]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[14]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[15]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[16]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[17]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[18]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[19]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[20]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[21]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[22]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a0[23]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[0]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[1]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[2]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[3]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[4]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[5]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[6]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[7]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[8]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[9]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[10]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[11]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[12]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[13]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[14]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[15]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[16]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[17]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[18]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[19]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[20]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[21]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[22]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a1[23]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[0]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[1]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[2]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[3]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[4]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[5]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[6]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[7]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[8]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[9]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[10]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[11]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[12]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[13]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[14]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[15]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[16]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[17]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[18]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[19]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[20]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[21]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[22]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a2[23]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[0]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[1]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[2]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[3]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[4]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[5]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[6]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[7]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[8]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[9]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[10]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[11]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[12]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[13]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[14]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[15]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[16]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[17]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[18]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[19]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[20]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[21]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[22]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+a3[23]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n53
+      3         1        0.00      0.00      0.00      0.00      0.00      0.00       4    
+n54
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n55
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n56
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n57
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n58
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n59
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n60
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n61
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n62
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n63
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n64
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n65
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n66
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n67
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n68
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n69
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n70
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n71
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n72
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n73
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n74
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n75
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n76
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n77
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n78
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n79
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n80
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n81
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n82
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n83
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n84
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n85
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n86
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n87
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n88
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n89
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n90
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n91
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n92
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n93
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n94
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n95
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n96
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n97
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n98
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n99
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n100
+     24         1        0.01      0.01      0.01      0.01      0.01      0.00      25    
+n101
+     24         1        0.01      0.01      0.01      0.01      0.01      0.00      25    
+n102
+     24         1        0.01      0.01      0.01      0.01      0.01      0.00      25    
+n103
+     24         1        0.01      0.01      0.01      0.01      0.01      0.00      25    
+n104
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+n105
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[0]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[1]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[2]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[3]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[4]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[5]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[6]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[7]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[8]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[9]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[10]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[11]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[12]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[13]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[14]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[15]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[16]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[17]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[18]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[19]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[20]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[21]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[22]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+out[23]
+      1         1        0.00      0.00      0.00      0.00      0.00      0.00       2    
+sel[0]
+      2         1        0.00      0.00      0.00      0.00      0.00      0.00       3    
+sel[1]
+      4         1        0.00      0.00      0.00      0.00      0.00      0.00       5    
+-----------------------------------------------------------------------------------------------
+Total 175 nets
+    273       175        0.13      0.13      0.13      0.13      0.13      0.00     448
+Maximum
+     24         1        0.01      0.01      0.01      0.01      0.01      0.00      25
+Average
+   1.56      1.00        0.00      0.00      0.00      0.00      0.00      0.00    2.56
+1
+ 
+****************************************
+Report : compile_options
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Design                                   Compile Option         Value
+--------------------------------------------------------------------------------
+mux4                                     flatten                false
+                                         structure              true
+                                         structure_boolean      true
+                                         structure_timing       true
+                                         fix_multiple_port_nets feedthroughs
+                                                                constants
+                                                                outputs
+                                                                buffer_constants
+                                         isolate_port           disabled
+--------------------------------------------------------------------------------
+1
+ 
+****************************************
+Report : constraint
+        -all_violators
+        -verbose
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+
+    Net: out[0]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[1]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[2]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[3]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[4]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[5]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[6]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[7]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[8]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[9]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[10]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[11]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[12]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[13]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[14]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[15]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[16]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[17]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[18]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[19]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[20]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[21]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[22]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: out[23]
+
+    Capacitance            0.00
+  - min_capacitance        0.00
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Design: mux4
+
+    max_leakage_power          0.00
+  - Current Leakage Power    159.60
+  ----------------------------------
+    Slack                   -159.60  (VIOLATED)
+
+
+1
+ 
+****************************************
+Report : timing
+        -path end
+        -delay min
+        -max_paths 10
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+out[9] (out)                        0.01 r            0.00         0.01
+out[8] (out)                        0.01 r            0.00         0.01
+out[7] (out)                        0.01 r            0.00         0.01
+out[6] (out)                        0.01 r            0.00         0.01
+out[5] (out)                        0.01 r            0.00         0.01
+out[4] (out)                        0.01 r            0.00         0.01
+out[3] (out)                        0.01 r            0.00         0.01
+out[2] (out)                        0.01 r            0.00         0.01
+out[1] (out)                        0.01 r            0.00         0.01
+out[0] (out)                        0.01 r            0.00         0.01
+
+1
+ 
+****************************************
+Report : timing
+        -path end
+        -delay max
+        -max_paths 10
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+out[9] (out)                        0.10 r            2.50         2.40
+out[8] (out)                        0.10 r            2.50         2.40
+out[7] (out)                        0.10 r            2.50         2.40
+out[6] (out)                        0.10 r            2.50         2.40
+out[5] (out)                        0.10 r            2.50         2.40
+out[4] (out)                        0.10 r            2.50         2.40
+out[3] (out)                        0.10 r            2.50         2.40
+out[2] (out)                        0.10 r            2.50         2.40
+out[1] (out)                        0.10 r            2.50         2.40
+out[0] (out)                        0.10 r            2.50         2.40
+
+1
+ 
+****************************************
+Report : timing
+        -path full_clock
+        -delay min
+        -input_pins
+        -nets
+        -max_paths 10
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+  Startpoint: a0[9] (input port clocked by ext_clk_virt)
+  Endpoint: out[9] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[9] (in)                               0.00       0.00 r
+  a0[9] (net)                    1         0.00       0.00 r
+  u109/A2 (AOI22D1BWP30P140)               0.00       0.00 r
+  u109/ZN (AOI22D1BWP30P140)               0.01       0.01 f
+  n73 (net)                      1         0.00       0.01 f
+  u111/A1 (ND2D1BWP30P140)                 0.00       0.01 f
+  u111/ZN (ND2D1BWP30P140)                 0.01       0.01 r
+  out[9] (net)                   1         0.00       0.01 r
+  out[9] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[8] (input port clocked by ext_clk_virt)
+  Endpoint: out[8] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[8] (in)                               0.00       0.00 r
+  a0[8] (net)                    1         0.00       0.00 r
+  u106/A2 (AOI22D1BWP30P140)               0.00       0.00 r
+  u106/ZN (AOI22D1BWP30P140)               0.01       0.01 f
+  n71 (net)                      1         0.00       0.01 f
+  u108/A1 (ND2D1BWP30P140)                 0.00       0.01 f
+  u108/ZN (ND2D1BWP30P140)                 0.01       0.01 r
+  out[8] (net)                   1         0.00       0.01 r
+  out[8] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[7] (input port clocked by ext_clk_virt)
+  Endpoint: out[7] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[7] (in)                               0.00       0.00 r
+  a0[7] (net)                    1         0.00       0.00 r
+  u103/A2 (AOI22D1BWP30P140)               0.00       0.00 r
+  u103/ZN (AOI22D1BWP30P140)               0.01       0.01 f
+  n69 (net)                      1         0.00       0.01 f
+  u105/A1 (ND2D1BWP30P140)                 0.00       0.01 f
+  u105/ZN (ND2D1BWP30P140)                 0.01       0.01 r
+  out[7] (net)                   1         0.00       0.01 r
+  out[7] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[6] (input port clocked by ext_clk_virt)
+  Endpoint: out[6] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[6] (in)                               0.00       0.00 r
+  a0[6] (net)                    1         0.00       0.00 r
+  u100/A2 (AOI22D1BWP30P140)               0.00       0.00 r
+  u100/ZN (AOI22D1BWP30P140)               0.01       0.01 f
+  n67 (net)                      1         0.00       0.01 f
+  u102/A1 (ND2D1BWP30P140)                 0.00       0.01 f
+  u102/ZN (ND2D1BWP30P140)                 0.01       0.01 r
+  out[6] (net)                   1         0.00       0.01 r
+  out[6] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[5] (input port clocked by ext_clk_virt)
+  Endpoint: out[5] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[5] (in)                               0.00       0.00 r
+  a0[5] (net)                    1         0.00       0.00 r
+  u97/A2 (AOI22D1BWP30P140)                0.00       0.00 r
+  u97/ZN (AOI22D1BWP30P140)                0.01       0.01 f
+  n65 (net)                      1         0.00       0.01 f
+  u99/A1 (ND2D1BWP30P140)                  0.00       0.01 f
+  u99/ZN (ND2D1BWP30P140)                  0.01       0.01 r
+  out[5] (net)                   1         0.00       0.01 r
+  out[5] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[4] (input port clocked by ext_clk_virt)
+  Endpoint: out[4] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[4] (in)                               0.00       0.00 r
+  a0[4] (net)                    1         0.00       0.00 r
+  u94/A2 (AOI22D1BWP30P140)                0.00       0.00 r
+  u94/ZN (AOI22D1BWP30P140)                0.01       0.01 f
+  n63 (net)                      1         0.00       0.01 f
+  u96/A1 (ND2D1BWP30P140)                  0.00       0.01 f
+  u96/ZN (ND2D1BWP30P140)                  0.01       0.01 r
+  out[4] (net)                   1         0.00       0.01 r
+  out[4] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[3] (input port clocked by ext_clk_virt)
+  Endpoint: out[3] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[3] (in)                               0.00       0.00 r
+  a0[3] (net)                    1         0.00       0.00 r
+  u91/A2 (AOI22D1BWP30P140)                0.00       0.00 r
+  u91/ZN (AOI22D1BWP30P140)                0.01       0.01 f
+  n61 (net)                      1         0.00       0.01 f
+  u93/A1 (ND2D1BWP30P140)                  0.00       0.01 f
+  u93/ZN (ND2D1BWP30P140)                  0.01       0.01 r
+  out[3] (net)                   1         0.00       0.01 r
+  out[3] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[2] (input port clocked by ext_clk_virt)
+  Endpoint: out[2] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[2] (in)                               0.00       0.00 r
+  a0[2] (net)                    1         0.00       0.00 r
+  u88/A2 (AOI22D1BWP30P140)                0.00       0.00 r
+  u88/ZN (AOI22D1BWP30P140)                0.01       0.01 f
+  n59 (net)                      1         0.00       0.01 f
+  u90/A1 (ND2D1BWP30P140)                  0.00       0.01 f
+  u90/ZN (ND2D1BWP30P140)                  0.01       0.01 r
+  out[2] (net)                   1         0.00       0.01 r
+  out[2] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[1] (input port clocked by ext_clk_virt)
+  Endpoint: out[1] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[1] (in)                               0.00       0.00 r
+  a0[1] (net)                    1         0.00       0.00 r
+  u85/A2 (AOI22D1BWP30P140)                0.00       0.00 r
+  u85/ZN (AOI22D1BWP30P140)                0.01       0.01 f
+  n57 (net)                      1         0.00       0.01 f
+  u87/A1 (ND2D1BWP30P140)                  0.00       0.01 f
+  u87/ZN (ND2D1BWP30P140)                  0.01       0.01 r
+  out[1] (net)                   1         0.00       0.01 r
+  out[1] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: a0[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[0] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  a0[0] (in)                               0.00       0.00 r
+  a0[0] (net)                    1         0.00       0.00 r
+  u80/A2 (AOI22D1BWP30P140)                0.00       0.00 r
+  u80/ZN (AOI22D1BWP30P140)                0.01       0.01 f
+  n55 (net)                      1         0.00       0.01 f
+  u84/A1 (ND2D1BWP30P140)                  0.00       0.01 f
+  u84/ZN (ND2D1BWP30P140)                  0.01       0.01 r
+  out[0] (net)                   1         0.00       0.01 r
+  out[0] (out)                             0.00       0.01 r
+  data arrival time                                   0.01
+
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.01
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+1
+ 
+****************************************
+Report : timing
+        -path full_clock
+        -delay max
+        -input_pins
+        -nets
+        -max_paths 10
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Operating Conditions: tt0p9v25c   Library: tcbn28hpcplusbwp30p140tt0p9v25c
+Wire Load Model Mode: segmented
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[9] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u110/B1 (AOI22D1BWP30P140)               0.00       0.07 r
+  u110/ZN (AOI22D1BWP30P140)               0.02       0.09 f
+  n72 (net)                      1         0.00       0.09 f
+  u111/A2 (ND2D1BWP30P140)                 0.00       0.09 f
+  u111/ZN (ND2D1BWP30P140)                 0.01       0.10 r
+  out[9] (net)                   1         0.00       0.10 r
+  out[9] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[8] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u107/B1 (AOI22D1BWP30P140)               0.00       0.07 r
+  u107/ZN (AOI22D1BWP30P140)               0.02       0.09 f
+  n70 (net)                      1         0.00       0.09 f
+  u108/A2 (ND2D1BWP30P140)                 0.00       0.09 f
+  u108/ZN (ND2D1BWP30P140)                 0.01       0.10 r
+  out[8] (net)                   1         0.00       0.10 r
+  out[8] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[7] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u104/B1 (AOI22D1BWP30P140)               0.00       0.07 r
+  u104/ZN (AOI22D1BWP30P140)               0.02       0.09 f
+  n68 (net)                      1         0.00       0.09 f
+  u105/A2 (ND2D1BWP30P140)                 0.00       0.09 f
+  u105/ZN (ND2D1BWP30P140)                 0.01       0.10 r
+  out[7] (net)                   1         0.00       0.10 r
+  out[7] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[6] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u101/B1 (AOI22D1BWP30P140)               0.00       0.07 r
+  u101/ZN (AOI22D1BWP30P140)               0.02       0.09 f
+  n66 (net)                      1         0.00       0.09 f
+  u102/A2 (ND2D1BWP30P140)                 0.00       0.09 f
+  u102/ZN (ND2D1BWP30P140)                 0.01       0.10 r
+  out[6] (net)                   1         0.00       0.10 r
+  out[6] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[5] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u98/B1 (AOI22D1BWP30P140)                0.00       0.07 r
+  u98/ZN (AOI22D1BWP30P140)                0.02       0.09 f
+  n64 (net)                      1         0.00       0.09 f
+  u99/A2 (ND2D1BWP30P140)                  0.00       0.09 f
+  u99/ZN (ND2D1BWP30P140)                  0.01       0.10 r
+  out[5] (net)                   1         0.00       0.10 r
+  out[5] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[4] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u95/B1 (AOI22D1BWP30P140)                0.00       0.07 r
+  u95/ZN (AOI22D1BWP30P140)                0.02       0.09 f
+  n62 (net)                      1         0.00       0.09 f
+  u96/A2 (ND2D1BWP30P140)                  0.00       0.09 f
+  u96/ZN (ND2D1BWP30P140)                  0.01       0.10 r
+  out[4] (net)                   1         0.00       0.10 r
+  out[4] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[3] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u92/B1 (AOI22D1BWP30P140)                0.00       0.07 r
+  u92/ZN (AOI22D1BWP30P140)                0.02       0.09 f
+  n60 (net)                      1         0.00       0.09 f
+  u93/A2 (ND2D1BWP30P140)                  0.00       0.09 f
+  u93/ZN (ND2D1BWP30P140)                  0.01       0.10 r
+  out[3] (net)                   1         0.00       0.10 r
+  out[3] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[2] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u89/B1 (AOI22D1BWP30P140)                0.00       0.07 r
+  u89/ZN (AOI22D1BWP30P140)                0.02       0.09 f
+  n58 (net)                      1         0.00       0.09 f
+  u90/A2 (ND2D1BWP30P140)                  0.00       0.09 f
+  u90/ZN (ND2D1BWP30P140)                  0.01       0.10 r
+  out[2] (net)                   1         0.00       0.10 r
+  out[2] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[1] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u86/B1 (AOI22D1BWP30P140)                0.00       0.07 r
+  u86/ZN (AOI22D1BWP30P140)                0.02       0.09 f
+  n56 (net)                      1         0.00       0.09 f
+  u87/A2 (ND2D1BWP30P140)                  0.00       0.09 f
+  u87/ZN (ND2D1BWP30P140)                  0.01       0.10 r
+  out[1] (net)                   1         0.00       0.10 r
+  out[1] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+  Startpoint: sel[0] (input port clocked by ext_clk_virt)
+  Endpoint: out[0] (output port clocked by ext_clk_virt)
+  Path Group: ext_clk_virt
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  mux4               ZeroWireload          tcbn28hpcplusbwp30p140tt0p9v25c
+
+  Point                        Fanout      Incr       Path
+  -----------------------------------------------------------
+  clock ext_clk_virt (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.00       0.00 r
+  sel[0] (in)                              0.00       0.00 r
+  sel[0] (net)                   2         0.00       0.00 r
+  u78/I (INVD1BWP30P140)                   0.00       0.00 r
+  u78/ZN (INVD1BWP30P140)                  0.01       0.01 f
+  n53 (net)                      3         0.00       0.01 f
+  u82/B1 (INR2D1BWP30P140)                 0.00       0.01 f
+  u82/ZN (INR2D1BWP30P140)                 0.06       0.07 r
+  n102 (net)                    24         0.00       0.07 r
+  u83/B1 (AOI22D1BWP30P140)                0.00       0.07 r
+  u83/ZN (AOI22D1BWP30P140)                0.02       0.09 f
+  n54 (net)                      1         0.00       0.09 f
+  u84/A2 (ND2D1BWP30P140)                  0.00       0.09 f
+  u84/ZN (ND2D1BWP30P140)                  0.01       0.10 r
+  out[0] (net)                   1         0.00       0.10 r
+  out[0] (out)                             0.00       0.10 r
+  data arrival time                                   0.10
+
+  clock ext_clk_virt (rise edge)           2.50       2.50
+  clock network delay (ideal)              0.00       2.50
+  output external delay                    0.00       2.50
+  data required time                                  2.50
+  -----------------------------------------------------------
+  data required time                                  2.50
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         2.40
+
+
+1
+ 
+****************************************
+Report : clocks
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+ext_clk_virt     2.50   {0 1.25}                      {}
+--------------------------------------------------------------------------------
+1
+ 
+****************************************
+Report : timing_requirements
+        -attributes
+Design : mux4
+Version: P-2019.03-SP5-6
+Date   : Mon Apr 29 18:25:02 2024
+****************************************
+
+1

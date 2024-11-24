@@ -1,0 +1,11 @@
+rm *~
+rm ../report/*
+rm ../sdc/*
+rm ../syn_rtl/*
+rm *.log
+rm -rf WORK
+rm -r alib-52
+rm *.mr
+rm *.syn
+rm *.pvl
+rm *.svf

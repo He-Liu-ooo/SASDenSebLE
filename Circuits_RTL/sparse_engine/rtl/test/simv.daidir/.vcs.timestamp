@@ -1,0 +1,153 @@
+0 
+36
++itf+/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/vcsdp_lite.tab
++notimingcheck
++v2k
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvirsim.so /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/liberrorinf.so /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libsnpsmalloc.so /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12/share/PLI/VCS/LINUX64/pli.a -ldl
+-Mupdate
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/include
+-P
+-Xufe=2steps
+-debug_access+all
+-debug_region+cell
+-f filelist
+-fsdb
+-full64
+-gen_obj
+-kdb
+-picarchive
+-sverilog
+/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/bin/vcs1
+/usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12/share/PLI/VCS/LINUX64/verdi.tab
+filelist
+96
+_CE_M=
+_CE_CONDA=
+XDG_SESSION_ID=745
+XDG_RUNTIME_DIR=/run/user/1103
+XDG_DATA_DIRS=/home/hel19/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+VSCODE_IPC_HOOK_CLI=/run/user/1103/vscode-ipc-f341318c-62c1-4f1e-8014-ed9036a8938a.sock
+VSCODE_GIT_IPC_HANDLE=/run/user/1103/vscode-git-2de8990f09.sock
+VSCODE_GIT_ASKPASS_NODE=/home/hel19/.vscode-server/cli/servers/Stable-e170252f762678dec6ca2cc69aba1570769a5d39/server/node
+VSCODE_GIT_ASKPASS_MAIN=/home/hel19/.vscode-server/cli/servers/Stable-e170252f762678dec6ca2cc69aba1570769a5d39/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VMR_MODE_FLAG=64
+VERDI_HOME=/usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64
+TERM_PROGRAM_VERSION=1.88.1
+TERM_PROGRAM=vscode
+SYSTEMC_HOME=/home/hel19/workspace/systemc
+SYNTHESIS_HOME=/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6
+SYNOPSYS_INSTALLER_HOME=/usr/local/bin/Synopsys/installer/v5.6
+SYNOPSYS_HOME=/usr/local/bin/Synopsys
+SSL_CERT_FILE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
+SSL_CERT_DIR=/etc/pki/tls/certs
+SSH_CONNECTION=101.6.70.1 11261 101.6.65.63 22
+SSH_CLIENT=101.6.70.1 11261 22
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPSPATH=/usr/local/bin/Synopsys/syn/P-2019.03-SP5-6/bin
+SELINUX_USE_CURRENT_RANGE=
+SELINUX_ROLE_REQUESTED=
+SELINUX_LEVEL_REQUESTED=
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+QT_GRAPHICSSYSTEM_CHECKED=1
+QTLIB=/usr/lib64/qt-3.3/lib
+QTINC=/usr/lib64/qt-3.3/include
+QTDIR=/usr/lib64/qt-3.3
+OVA_UUM=0
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+ICV_HOME_DIR=/usr/local/bin/Synopsys/icvalidator/Q-2019.12-SP3-9
+HISTCONTROL=ignoredups
+GIT_ASKPASS=/home/hel19/.vscode-server/cli/servers/Stable-e170252f762678dec6ca2cc69aba1570769a5d39/server/extensions/git/dist/askpass.sh
+DVE=/usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/gui/dve
+CONDA_SHLVL=0
+CONDA_PYTHON_EXE=/opt/anaconda3/bin/python
+CONDA_EXE=/opt/anaconda3/bin/conda
+CONDA_BACKUP_host_alias=x86_64-conda-linux-gnu
+CONDA_BACKUP_build_alias=x86_64-conda-linux-gnu
+CONDA_BACKUP__CONDA_PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_x86_64_conda_cos6_linux_gnu
+CONDA_BACKUP_STRIP=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-strip
+CONDA_BACKUP_STRINGS=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-strings
+CONDA_BACKUP_SIZE=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-size
+CONDA_BACKUP_READELF=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-readelf
+CONDA_BACKUP_RANLIB=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-ranlib
+CONDA_BACKUP_OBJDUMP=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-objdump
+CONDA_BACKUP_OBJCOPY=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-objcopy
+CONDA_BACKUP_NM=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-nm
+CONDA_BACKUP_MESON_ARGS=--buildtype release
+CONDA_BACKUP_LD_GOLD=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-ld.gold
+CONDA_BACKUP_LDFLAGS=-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/home/hel19/.conda/envs/pytorch/lib -Wl,-rpath-link,/home/hel19/.conda/envs/pytorch/lib -L/home/hel19/.conda/envs/pytorch/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/home/hel19/.conda/envs/pytorch/lib -Wl,-rpath-link,/home/hel19/.conda/envs/pytorch/lib -L/home/hel19/.conda/envs/pytorch/lib
+CONDA_BACKUP_LD=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-ld
+CONDA_BACKUP_HOST=x86_64-conda-linux-gnu
+CONDA_BACKUP_GXX=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-g++
+CONDA_BACKUP_GPROF=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-gprof
+CONDA_BACKUP_GCC_RANLIB=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-gcc-ranlib
+CONDA_BACKUP_GCC_NM=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-gcc-nm
+CONDA_BACKUP_GCC_AR=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-gcc-ar
+CONDA_BACKUP_GCC=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-gcc
+CONDA_BACKUP_ELFEDIT=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-elfedit
+CONDA_BACKUP_DEBUG_CXXFLAGS=-fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include
+CONDA_BACKUP_DEBUG_CPPFLAGS=-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /home/hel19/.conda/envs/pytorch/include -D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /home/hel19/.conda/envs/pytorch/include
+CONDA_BACKUP_DEBUG_CFLAGS=-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include
+CONDA_BACKUP_CXX_FOR_BUILD=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-c++
+CONDA_BACKUP_CXXFLAGS=-fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include
+CONDA_BACKUP_CXXFILT=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-c++filt
+CONDA_BACKUP_CXX=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-c++
+CONDA_BACKUP_CPPFLAGS=-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/hel19/.conda/envs/pytorch/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/hel19/.conda/envs/pytorch/include
+CONDA_BACKUP_CPP=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-cpp
+CONDA_BACKUP_CONDA_TOOLCHAIN_HOST=x86_64-conda-linux-gnu
+CONDA_BACKUP_CONDA_TOOLCHAIN_BUILD=x86_64-conda-linux-gnu
+CONDA_BACKUP_CONDA_BUILD_SYSROOT=/home/hel19/.conda/envs/pytorch/x86_64-conda-linux-gnu/sysroot
+CONDA_BACKUP_CMAKE_PREFIX_PATH=/home/hel19/.conda/envs/pytorch:/home/hel19/.conda/envs/pytorch/x86_64-conda-linux-gnu/sysroot/usr
+CONDA_BACKUP_CFLAGS=-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/hel19/.conda/envs/pytorch/include
+CONDA_BACKUP_CC_FOR_BUILD=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-cc
+CONDA_BACKUP_CC=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-cc
+CONDA_BACKUP_BUILD=x86_64-conda-linux-gnu
+CONDA_BACKUP_AS=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-as
+CONDA_BACKUP_AR=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-ar
+CONDA_BACKUP_ADDR2LINE=/home/hel19/.conda/envs/pytorch/bin/x86_64-conda-linux-gnu-addr2line
+COLORTERM=truecolor
+CMAKE_HOME=/home/hel19/local/cmake-3.28.1
+0
+9
+1714234026 ../int8mul.sv
+1714234019 ../int24add.sv
+1714234012 ../int8add.sv
+1714286797 ../add_mul_acc_wrap.sv
+1714286859 ../add_mul_acc_vector.sv
+1714568466 ./tb_add_mul_acc_vector.sv
+1714233961 filelist
+1615804056 /usr/local/bin/Synopsys/verdi/P-2019.06-SP2-12/share/PLI/VCS/LINUX64/verdi.tab
+1615871753 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/vcsdp_lite.tab
+4
+1615872913 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvirsim.so
+1615872523 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/liberrorinf.so
+1615872470 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libsnpsmalloc.so
+1615872519 /usr/local/bin/Synopsys/vcs/P-2019.06-SP2-12/linux64/lib/libvfs.so
+1714568529 simv.daidir
+-1 partitionlib
