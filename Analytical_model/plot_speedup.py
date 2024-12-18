@@ -17,17 +17,19 @@ if choice == 0:
     plt.plot(x_list, data['ViTCoD speedup'], label='ViTCoD', marker='x')
 
     for i, txt in enumerate(data['GPU speedup']):
-        plt.text(x_list[i], txt, str(round(txt, 1)), fontsize=9, color='blue', verticalalignment='bottom', horizontalalignment='right')
+        plt.text(x_list[i], txt, str(round(txt, 2)), fontsize=9, color='blue', verticalalignment='bottom', horizontalalignment='right')
     for i, txt in enumerate(data['DSA_S speedup']):
-        plt.text(x_list[i], txt-8, str(round(txt, 1)), fontsize=9, color='orange', verticalalignment='bottom', horizontalalignment='right')
+        plt.text(x_list[i], txt, str(round(txt, 2)), fontsize=9, color='orange', verticalalignment='bottom', horizontalalignment='right')
     for i, txt in enumerate(data['DSA_D speedup']):
-        plt.text(x_list[i], txt+5, str(round(txt, 1)), fontsize=9, color='green', verticalalignment='bottom', horizontalalignment='right')
+        plt.text(x_list[i], txt+5, str(round(txt, 2)), fontsize=9, color='green', verticalalignment='bottom', horizontalalignment='right')
     for i, txt in enumerate(data['ViTCoD speedup']):
-        plt.text(x_list[i], txt, str(round(txt, 1)), fontsize=9, color='red', verticalalignment='bottom', horizontalalignment='right')
+        plt.text(x_list[i], txt, str(round(txt, 2)), fontsize=9, color='red', verticalalignment='bottom', horizontalalignment='right')
         
     plt.xticks(x_list, seq_len_list)
+    plt.yscale('log')
     plt.xlabel('Sequence Length')
     plt.ylabel('Speedup')
+    plt.ylim(1, 200)
     # plt.axhline(y=0, color='r', linestyle='-', linewidth=2)
 
     plt.legend()
@@ -49,6 +51,7 @@ else:
         plt.text(x_list[i], txt, str(round(txt, 2)), fontsize=9, color='orange', verticalalignment='bottom', horizontalalignment='right')
         
     plt.xticks(x_list, core_num_list)
+    # plt.yscale('log')
     plt.xlabel('Number of TrPEs in One TrPC')
     plt.ylabel('Speedup')
     plt.ylim(0, 10)
