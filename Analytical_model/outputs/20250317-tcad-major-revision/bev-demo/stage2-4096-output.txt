@@ -1,0 +1,105 @@
+2025-03-18 23:06:31
+
+|||||||||||||||||||||| sys profile |||||||||||||||||||||||
+our core pair x num: 4
+our core pair y num: 4
+mac lane: 16
+mac width: 16
+chiplet block num: 1
+chiplet num in block: 24
+core input buffer size: 16384 B
+core weight buffer size: 16384 B
+
+|||||||||||||||||||||| sw profile ||||||||||||||||||||||||
+d: 192
+dh: 32
+head num: 6
+s: 4096
+
+|||||||||||||||||| global buffer size ||||||||||||||||||||
+our global buffer size:      264192 B
+
+
++++++++++++++++++++ our latency calc +++++++++++++++++++++
+|||||||||||||||||||||| hw profiles |||||||||||||||||||||
+dram_bandwidth: 10 B/cycle
+dram_zero_load_cycles: 8 cycle
+global_buffer_bandwidth: 1287 B/cycle
+global_buffer_zero_load_cycles: 1 cycle
+global_buffer_size: 264192 B
+
+||||||||||||||||||||||||| MMM1 |||||||||||||||||||||||||
+act_height_per_chiplet: 171
+wet_col_per_core: 18
+wet_col_num_in_wet_buffer: 18
+wet_buffer_fill_num: 1
+act_block_num_in_input_buffer: 64
+input_buffer_fill_num: 3
+dram_act_cycles:          3291.2
+dram_wet_cycles:          461.1333333333334
+calc_cycles:              2322
+global_buffer_act_cycles: 27.46076146076146
+dram_output_cycles:       9857.6
+cycles: 15959.394094794094
+||||||||||||||||||||||||| ATTN |||||||||||||||||||||||||
+window_num: 83
+head_window_num: 498
+needed_window_num: 100
+rounds: 5
+
+||||||||||||||||||||||||| MMM2 |||||||||||||||||||||||||
+act_height_per_chiplet: 171
+wet_col_per_core: 6
+wet_col_num_in_wet_buffer: 6
+wet_buffer_fill_num: 1
+act_block_num_in_input_buffer: 64
+input_buffer_fill_num: 3
+dram_act_cycles:          3291.2
+dram_wet_cycles:          153.93333333333334
+calc_cycles:              774
+global_buffer_act_cycles: 27.46076146076146
+dram_output_cycles:       3291.2
+cycles: 7537.794094794094
+||||||||||||||||||||||||| MMM3 |||||||||||||||||||||||||
+act_height_per_chiplet: 171
+wet_col_per_core: 24
+wet_col_num_in_wet_buffer: 24
+wet_buffer_fill_num: 1
+act_block_num_in_input_buffer: 64
+input_buffer_fill_num: 3
+dram_act_cycles:          3291.2
+dram_wet_cycles:          614.7333333333333
+calc_cycles:              3096
+global_buffer_act_cycles: 27.46076146076146
+dram_output_cycles:       13140.8
+cycles: 20170.194094794093
+||||||||||||||||||||||||| MMM4 |||||||||||||||||||||||||
+act_height_per_chiplet: 171
+wet_col_per_core: 6
+wet_col_num_in_wet_buffer: 6
+wet_buffer_fill_num: 1
+act_block_num_in_input_buffer: 64
+input_buffer_fill_num: 9
+dram_act_cycles:          13140.8
+dram_wet_cycles:          614.7333333333333
+calc_cycles:              3078
+global_buffer_act_cycles: 109.84304584304584
+dram_output_cycles:       3291.2
+cycles: 20234.57637917638
+||||||||||||||||||||||||| TOTAL |||||||||||||||||||||||||
+cycles:               86934.55866355867
+tot_fc_dram_cycles:   54439.73333333334
+tot_fc_gb_cycles:     0
+tot_fc_calc_cycles:   9270
+tot_attn_dram_cycles: 15480.0
+tot_attn_gb_cycles:   45
+tot_attn_calc_cycles: 810
+tot_other_cycles:     6697.6
+tot_...+..._cycles:   86742.33333333334
++++++++++++++++++ our latency calc end +++++++++++++++++++
+
++++++++++++++++++ baseline latency calc ++++++++++++++++++
++++++++++++++++ baseline latency calc end ++++++++++++++++
+
+|||||||||||||||||||||||| cycles ||||||||||||||||||||||||||
+our attn cycles/our cycles:           16335.0/86934.55866355867-0.18789995890146877

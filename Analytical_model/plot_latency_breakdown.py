@@ -3,13 +3,14 @@ import pandas as pd
 import math
 import numpy as np
 
-# choice = 0 # traverse seq len
-choice = 1 # traverse core num
+choice = 0 # traverse seq len
+# choice = 1 # traverse core num
 if choice == 0:
-  raw_data_paths = ['./data/DSA_D_traverse_seq_len_latency_breakdown.csv', 
-                    './data/DSA_S_traverse_seq_len_latency_breakdown.csv', 
-                    './data/ViTCoD_traverse_seq_len_latency_breakdown.csv',
-                    './data/SASDenSebLE_traverse_seq_len_latency_breakdown.csv']
+  raw_data_paths = ['./data/20250318-bevdemo.csv']
+  # raw_data_paths = ['./data/DSA_D_traverse_seq_len_latency_breakdown.csv', 
+  #                   './data/DSA_S_traverse_seq_len_latency_breakdown.csv', 
+  #                   './data/ViTCoD_traverse_seq_len_latency_breakdown.csv',
+  #                   './data/SASDenSebLE_traverse_seq_len_latency_breakdown.csv']
 else:
   raw_data_paths = ['./data/DSA_D_traverse_core_num_latency_breakdown.csv', 
                     './data/DSA_S_traverse_core_num_latency_breakdown.csv', 
@@ -26,8 +27,10 @@ colors = {
 }
 
 if choice == 0:
-  seq_len_list = [512, 1024, 2048, 4096, 8192]
-  x_list = [1, 2, 3, 4, 5]
+  # seq_len_list = [512, 1024, 2048, 4096, 8192]
+  # x_list = [1, 2, 3, 4, 5]
+  seq_len_list = [512, 1024, 2048, 4096]
+  x_list = [1, 2, 3, 4]
 else:
   core_num_list = [8, 16, 32, 64]
   x_list = [1, 2, 3, 4]
@@ -91,6 +94,9 @@ for raw_data_path in raw_data_paths:
     elif 'SASDenSebLE' in raw_data_path:
       ax.set_title('SASDenSebLE Latency Breakdown')
       plt.savefig('./figs/SASDenSebLE_traverse_seq_len_latency_breakdown.png', dpi=300)
+    elif 'bev' in raw_data_path:
+      ax.set_title('BEVFusion Latency Breakdown')
+      plt.savefig('./figs/BEVFusion_latency_breakdown.png', dpi=300)
     else:
       assert(0)
 

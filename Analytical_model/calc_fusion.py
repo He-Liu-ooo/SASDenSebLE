@@ -1,3 +1,5 @@
+""" This is a script for BEVFusion demonstration. """
+
 import argparse
 import math
 import random
@@ -59,50 +61,62 @@ def argparser():
     # ap.add_argument('--global-buffer-baseline-bandwidth', type = int, default = 964131994261)
     # stage1
     # ap.add_argument('--exp-no', type = str, default = "stage1-2048")
+    # ap.add_argument('--s', type = int, default = 2048)
+    # ap.add_argument('--exp-no', type = str, default = "stage1-4096")
+    # ap.add_argument('--s', type = int, default = 4096)
+    # ap.add_argument('--exp-no', type = str, default = "stage1-8192")
+    # ap.add_argument('--s', type = int, default = 8192)
+    # ap.add_argument('--exp-no', type = str, default = "stage1-16384")
+    # ap.add_argument('--s', type = int, default = 16384)
     # ap.add_argument('--x', type = int, default = 4)
     # ap.add_argument('--y', type = int, default = 4)
     # ap.add_argument('--d', type = int, default = 96)
     # ap.add_argument('--head-num', type = int, default = 3)
-    # ap.add_argument('--s', type = int, default = 16384)
-    # ap.add_argument('--s', type = int, default = 8192)
-    # ap.add_argument('--s', type = int, default = 4096)
-    # ap.add_argument('--s', type = int, default = 2048)
     # ap.add_argument('--chiplet-block-num', type = int, default = 1) 
     # ap.add_argument('--chiplet-num-in-block', type = int, default = 24)
     # stage2
     # ap.add_argument('--exp-no', type = str, default = "stage2-1024")
+    # ap.add_argument('--s', type = int, default = 1024)
+    # ap.add_argument('--exp-no', type = str, default = "stage2-2048")
+    # ap.add_argument('--s', type = int, default = 2048)
+    # ap.add_argument('--exp-no', type = str, default = "stage2-4096")
+    # ap.add_argument('--s', type = int, default = 4096)
+    # ap.add_argument('--exp-no', type = str, default = "stage2-8192")
+    # ap.add_argument('--s', type = int, default = 8192)
     # ap.add_argument('--x', type = int, default = 4)
     # ap.add_argument('--y', type = int, default = 4)
     # ap.add_argument('--d', type = int, default = 192)
     # ap.add_argument('--head-num', type = int, default = 6)
-    # ap.add_argument('--s', type = int, default = 8192)
-    # ap.add_argument('--s', type = int, default = 4096)
-    # ap.add_argument('--s', type = int, default = 2048)
-    # ap.add_argument('--s', type = int, default = 1024)
     # ap.add_argument('--chiplet-block-num', type = int, default = 1) 
     # ap.add_argument('--chiplet-num-in-block', type = int, default = 24)
     # stage3
     # ap.add_argument('--exp-no', type = str, default = "stage3-512")
+    # ap.add_argument('--s', type = int, default = 512)
+    # ap.add_argument('--exp-no', type = str, default = "stage3-1024")
+    # ap.add_argument('--s', type = int, default = 1024)
+    # ap.add_argument('--exp-no', type = str, default = "stage3-2048")
+    # ap.add_argument('--s', type = int, default = 2048)
+    # ap.add_argument('--exp-no', type = str, default = "stage3-4096")
+    # ap.add_argument('--s', type = int, default = 4096)
     # ap.add_argument('--x', type = int, default = 4)
     # ap.add_argument('--y', type = int, default = 4)
     # ap.add_argument('--d', type = int, default = 384)
     # ap.add_argument('--head-num', type = int, default = 12)
-    # ap.add_argument('--s', type = int, default = 4096)
-    # ap.add_argument('--s', type = int, default = 2048)
-    # ap.add_argument('--s', type = int, default = 1024)
-    # ap.add_argument('--s', type = int, default = 512)
     # ap.add_argument('--chiplet-block-num', type = int, default = 1) 
     # ap.add_argument('--chiplet-num-in-block', type = int, default = 24)
     # stage4
-    ap.add_argument('--exp-no', type = str, default = "stage4-256")
+    # ap.add_argument('--exp-no', type = str, default = "stage4-256")
+    # ap.add_argument('--s', type = int, default = 256)
+    # ap.add_argument('--exp-no', type = str, default = "stage4-512")
+    # ap.add_argument('--s', type = int, default = 512)
+    # ap.add_argument('--exp-no', type = str, default = "stage4-1024")
+    # ap.add_argument('--s', type = int, default = 1024)
+    ap.add_argument('--exp-no', type = str, default = "stage4-2048")
+    ap.add_argument('--s', type = int, default = 2048)
     ap.add_argument('--x', type = int, default = 4)
     ap.add_argument('--y', type = int, default = 4)
     ap.add_argument('--d', type = int, default = 768)
     ap.add_argument('--head-num', type = int, default = 24)
-    # ap.add_argument('--s', type = int, default = 2048)
-    # ap.add_argument('--s', type = int, default = 1024)
-    # ap.add_argument('--s', type = int, default = 512)
-    ap.add_argument('--s', type = int, default = 256)
     ap.add_argument('--chiplet-block-num', type = int, default = 1) 
     ap.add_argument('--chiplet-num-in-block', type = int, default = 24)
     # """ baseline2 """
@@ -324,7 +338,7 @@ def mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, glob
         print(f"global_buffer_wet_cycles: {global_buffer_wet_cycles}")
         print(f"dram_output_cycles:       {dram_output_cycles}")
         
-    return cycles
+    return (cycles, dram_act_cycles, dram_wet_cycles, calc_cycles, global_buffer_wet_cycles, dram_output_cycles)
   
 # we only calculate the latency of one layer
 def our_latency(args, global_buffer_size):
@@ -351,16 +365,31 @@ def our_latency(args, global_buffer_size):
     print()
     
     cycles = 0
+    tot_fc_dram_cycles = 0
+    tot_fc_calc_cycles = 0
+    tot_fc_gb_cycles = 0
+    tot_attn_dram_cycles = 0
+    tot_attn_calc_cycles = 0
+    tot_attn_gb_cycles = 0
+    tot_other_cycles = 0
     seg_cycles = 0
+    seg_dram_act_cycles = 0
+    seg_dram_wet_cycles = 0
+    seg_calc_cycles = 0
+    seg_global_buffer_wet_cycles = 0
+    seg_dram_output_cycles = 0
     
     # MMM1
     print("||||||||||||||||||||||||| MMM1 |||||||||||||||||||||||||")    
     act_height = args.s
     reduced_dim = args.d
     wet_col = args.d * 3
-    seg_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
+    seg_cycles, seg_dram_act_cycles, seg_dram_wet_cycles, seg_calc_cycles, seg_global_buffer_wet_cycles, seg_dram_output_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
                 dram_bandwidth, dram_zero_load_cycles, global_buffer_bandwidth, global_buffer_zero_load_cycles)
     cycles += seg_cycles
+    tot_fc_dram_cycles += (seg_dram_act_cycles + seg_dram_wet_cycles + seg_dram_output_cycles)
+    tot_fc_calc_cycles += seg_calc_cycles
+    tot_fc_gb_cycles += seg_global_buffer_wet_cycles
     print(f"cycles: {seg_cycles}")
 
     # ATTN
@@ -391,12 +420,18 @@ def our_latency(args, global_buffer_size):
     block_num_in_reduced_dim = math.ceil(seg_seq_len / 16)
     if (qk_calc_cycles < av_mem_cycles):  # TODO routing latnecy here
         qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_mem_cycles) # TODO routing latency here
+        tot_attn_gb_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_mem_cycles) # TODO routing latency here
         qkavseg_cycles += av_calc_cycles
+        tot_attn_calc_cycles += av_calc_cycles
     else:
         qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + qk_calc_cycles)
+        tot_attn_gb_cycles += block_num_in_reduced_dim * qk_mem_cycles
+        tot_attn_calc_cycles += block_num_in_reduced_dim * qk_calc_cycles
         qkavseg_cycles += av_calc_cycles
+        tot_attn_calc_cycles += av_calc_cycles
     # the final add and norm latency, pipelined
     qkavseg_cycles += math.ceil(16 * args.dh / args.mac_lane)
+    tot_attn_calc_cycles += math.ceil(16 * args.dh / args.mac_lane)
     dram_o_cycles = (16 * args.dh * 15) / dram_bandwidth + dram_zero_load_cycles
     # latency of a full round
     qkavseg_all_cycles = dram_q_cycles + qkavseg_cycles + dram_o_cycles
@@ -405,6 +440,11 @@ def our_latency(args, global_buffer_size):
     qkavseg_all_cycles *= rounds
     cycles += qkavseg_all_cycles
     attention_cycles = qkavseg_all_cycles   
+    
+    tot_attn_dram_cycles = (dram_q_cycles + dram_o_cycles + dram_kv_cycles) * rounds
+    tot_attn_gb_cycles *= rounds
+    tot_attn_calc_cycles *= rounds
+    
     print() 
         
     # std_mac_cycles = args.mac_cycle
@@ -467,14 +507,19 @@ def our_latency(args, global_buffer_size):
     act_height = args.s
     reduced_dim = args.d
     wet_col = args.d
-    seg_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
+    seg_cycles, seg_dram_act_cycles, seg_dram_wet_cycles, seg_calc_cycles, seg_global_buffer_wet_cycles, seg_dram_output_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
                 dram_bandwidth, dram_zero_load_cycles, global_buffer_bandwidth, global_buffer_zero_load_cycles)
     cycles += seg_cycles
+    tot_fc_dram_cycles += (seg_dram_act_cycles + seg_dram_wet_cycles + seg_dram_output_cycles)
+    tot_fc_calc_cycles += seg_calc_cycles
+    tot_fc_gb_cycles += seg_global_buffer_wet_cycles
     print(f"cycles: {seg_cycles}")
     # residual connection & layer norm
     # old results move on chip (directly to cores) for residual connection
     cycles += (args.s * args.d / args.chiplet_num_in_block) / dram_bandwidth + dram_zero_load_cycles
+    tot_other_cycles += (args.s * args.d / args.chiplet_num_in_block) / dram_bandwidth + dram_zero_load_cycles
     cycles += (args.s * args.d / (args.chiplet_num_in_block * core_num_in_chiplet)) / args.mac_lane
+    tot_other_cycles += (args.s * args.d / (args.chiplet_num_in_block * core_num_in_chiplet)) / args.mac_lane
     # TODO layer norm 
     
     # MMM3
@@ -482,9 +527,12 @@ def our_latency(args, global_buffer_size):
     act_height = args.s
     reduced_dim = args.d
     wet_col = args.d * 4
-    seg_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
+    seg_cycles, seg_dram_act_cycles, seg_dram_wet_cycles, seg_calc_cycles, seg_global_buffer_wet_cycles, seg_dram_output_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
                 dram_bandwidth, dram_zero_load_cycles, global_buffer_bandwidth, global_buffer_zero_load_cycles)
     cycles += seg_cycles
+    tot_fc_dram_cycles += (seg_dram_act_cycles + seg_dram_wet_cycles + seg_dram_output_cycles)
+    tot_fc_calc_cycles += seg_calc_cycles
+    tot_fc_gb_cycles += seg_global_buffer_wet_cycles
     print(f"cycles: {seg_cycles}")   
     
     # MMM4
@@ -492,14 +540,32 @@ def our_latency(args, global_buffer_size):
     act_height = args.s
     reduced_dim = args.d * 4
     wet_col = args.d
-    seg_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
+    seg_cycles, seg_dram_act_cycles, seg_dram_wet_cycles, seg_calc_cycles, seg_global_buffer_wet_cycles, seg_dram_output_cycles = mmm_cycles(args, act_height, reduced_dim, wet_col, core_num_in_chiplet, global_buffer_size, 
                 dram_bandwidth, dram_zero_load_cycles, global_buffer_bandwidth, global_buffer_zero_load_cycles)
     cycles += seg_cycles
+    tot_fc_dram_cycles += (seg_dram_act_cycles + seg_dram_wet_cycles + seg_dram_output_cycles)
+    tot_fc_calc_cycles += seg_calc_cycles
+    tot_fc_gb_cycles += seg_global_buffer_wet_cycles
     print(f"cycles: {seg_cycles}")
     # residual connection & layer norm
     # old results move on chip (directly to cores) for residual connection
     cycles += (args.s * args.d / args.chiplet_num_in_block) / dram_bandwidth + dram_zero_load_cycles
+    tot_other_cycles += (args.s * args.d / args.chiplet_num_in_block) / dram_bandwidth + dram_zero_load_cycles
     cycles += (args.s * args.d / (args.chiplet_num_in_block * core_num_in_chiplet)) / args.mac_lane
+    tot_other_cycles += (args.s * args.d / (args.chiplet_num_in_block * core_num_in_chiplet)) / args.mac_lane
+    
+    print("||||||||||||||||||||||||| TOTAL |||||||||||||||||||||||||")    
+    print(f"cycles:               {cycles}")
+    print(f"tot_fc_dram_cycles:   {tot_fc_dram_cycles}")
+    print(f"tot_fc_gb_cycles:     {tot_fc_gb_cycles}")
+    print(f"tot_fc_calc_cycles:   {tot_fc_calc_cycles}")
+    print(f"tot_attn_dram_cycles: {tot_attn_dram_cycles}")
+    print(f"tot_attn_gb_cycles:   {tot_attn_gb_cycles}")
+    print(f"tot_attn_calc_cycles: {tot_attn_calc_cycles}")
+    print(f"tot_other_cycles:     {tot_other_cycles}")
+    print(f"tot_...+..._cycles:   {tot_fc_dram_cycles + tot_fc_gb_cycles + tot_fc_calc_cycles + tot_attn_dram_cycles + tot_attn_gb_cycles + tot_attn_calc_cycles + tot_other_cycles}")
+    
+    
     # TODO layer norm  
     
     # """ s/16 * s/16 size, every element denotes the maximum sparse values among its 16 rows """

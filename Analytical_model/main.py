@@ -25,6 +25,8 @@ def argparser():
     ap.add_argument('--core-weight-buffer-size', type = int, default = 16384)
     # 16:1 dot production & accumulation
     ap.add_argument('--mac-cycle', type = int, default = 1)
+    ap.add_argument('--is-pim', type = bool, default = False)
+    # ap.add_argument('--is-pim', type = bool, default = True)
     
     """ Mapping parameters """
     ap.add_argument('--x', type = int, default = 4)
@@ -40,23 +42,29 @@ def argparser():
     ap.add_argument('--a-from-baseline-unnormed-bytewidth', type = int, default = 2)
     # NOTE: here we need to run the entire attention map, sum the max sparse number of all rows within a mac-lane * mac-width block across all mac-lane * mac-width blocks,
     # number of sparse value in the row with the maximum number of sparse value
-    ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.0405982905982906)
     # average number of sparse data per mac-lane * mac-width block
     ap.add_argument('--sparse-data-cnt-per-block', type = float, default = 0.315910585)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.0405982905982906)
+    
+    """ ============================== traverse seq len ================================= """
     
     """ Workload parameters """
-    ap.add_argument('--dh', type = int, default = 32)
-    ap.add_argument('--d', type = int, default = 768)
-    ap.add_argument('--head-num', type = int, default = 24)
-    """ ============================== traverse seq len ================================= """
+    # ap.add_argument('--dh', type = int, default = 32)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.0405982905982906)
+    
     # # number of chiplet group (number of layers that can execute at the same time)
     # ap.add_argument('--chiplet-block-num', type = int, default = 1) 
-    # should be integer multiple of attn heads
+    # # should be integer multiple of attn heads
     # ap.add_argument('--chiplet-num-in-block', type = int, default = 24)
     # ap.add_argument('--our-core-pair-x-num', type = int, default = 4)
     # ap.add_argument('--our-core-pair-y-num', type = int, default = 4)
+    
     """ baseline1 """
     # ap.add_argument('--exp-no', type = int, default = 1)
+    # ap.add_argument('--baseline-pim-mac-num', type = int, default = 11900)
+    # ap.add_argument('--our-pim-mac-num', type = int, default = 1580)
     # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
     # ap.add_argument('--sys-routing-en', type = float, default = 8.649423619)
     # ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 2.327792289)
@@ -67,6 +75,8 @@ def argparser():
     # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 7)
     # ap.add_argument('--s', type = int, default = 512)
     # ap.add_argument('--exp-no', type = int, default = 2)
+    # ap.add_argument('--baseline-pim-mac-num', type = int, default = 20500)
+    # ap.add_argument('--our-pim-mac-num', type = int, default = 2110)
     # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
     # ap.add_argument('--sys-routing-en', type = float, default = 8.689775026)
     # ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 2.457448638)
@@ -77,6 +87,8 @@ def argparser():
     # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 4)
     # ap.add_argument('--s', type = int, default = 1024)
     # ap.add_argument('--exp-no', type = int, default = 3)
+    # ap.add_argument('--baseline-pim-mac-num', type = int, default = 34500)
+    # ap.add_argument('--our-pim-mac-num', type = int, default = 4220)
     # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
     # ap.add_argument('--sys-routing-en', type = float, default = 8.849340892)
     # ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 2.733877718)
@@ -87,6 +99,8 @@ def argparser():
     # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 5)
     # ap.add_argument('--s', type = int, default = 2048)
     # ap.add_argument('--exp-no', type = int, default = 4)
+    # ap.add_argument('--pim-mac-num', type = int, default = 42700)
+    # ap.add_argument('--our-pim-mac-num', type = int, default = 8430)
     # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
     # ap.add_argument('--sys-routing-en', type = float, default = 9.160137699)
     # ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 3.031515455)
@@ -97,6 +111,8 @@ def argparser():
     # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
     # ap.add_argument('--s', type = int, default = 4096)
     # ap.add_argument('--exp-no', type = int, default = 17)
+    # ap.add_argument('--baseline-pim-mac-num', type = int, default = 59100)
+    # ap.add_argument('--our-pim-mac-num', type = int, default = 13100)
     # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
     # ap.add_argument('--sys-routing-en', type = float, default = 9.494147209)
     # ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 3.762943711)
@@ -159,7 +175,12 @@ def argparser():
     # ap.add_argument('--s', type = int, default = 8192)
     """ ============================== traverse seq len ================================= """
     """ ============================== traverse core num ================================ """
-    ap.add_argument('--s', type = int, default = 2048)
+    """ Workload parameters """
+    # ap.add_argument('--dh', type = int, default = 32)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.0405982905982906)
+    # ap.add_argument('--s', type = int, default = 2048)
     """ baseline1 """
     # 4
     # ap.add_argument('--exp-no', type = int, default = 9)
@@ -261,20 +282,208 @@ def argparser():
     # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
     # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
     # 32
-    ap.add_argument('--exp-no', type = int, default = 16)
-    ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
-    ap.add_argument('--chiplet-block-num', type = int, default = 1) 
-    ap.add_argument('--chiplet-num-in-block', type = int, default = 12)
-    ap.add_argument('--sys-routing-en', type = float, default = 8.689775026)
-    ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 1.920660232)
-    ap.add_argument('--global-buffer-access-ourdesign-en', type = float, default = 1.913170488)
-    ap.add_argument('--global-buffer-baseline-bandwidth', type = int, default = 1030181087000)
-    ap.add_argument('--global-buffer-our-bandwidth', type = int, default = 1030181087000)
-    ap.add_argument('--our-core-pair-x-num', type = int, default = 4)
-    ap.add_argument('--our-core-pair-y-num', type = int, default = 8)
-    ap.add_argument('--baseline-core-pair-x-num', type = int, default = 1)
-    ap.add_argument('--baseline-core-pair-y-num', type = int, default = 37)
+    # ap.add_argument('--exp-no', type = int, default = 16)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--chiplet-block-num', type = int, default = 1) 
+    # ap.add_argument('--chiplet-num-in-block', type = int, default = 12)
+    # ap.add_argument('--sys-routing-en', type = float, default = 8.689775026)
+    # ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 1.920660232)
+    # ap.add_argument('--global-buffer-access-ourdesign-en', type = float, default = 1.913170488)
+    # ap.add_argument('--global-buffer-baseline-bandwidth', type = int, default = 1030181087000)
+    # ap.add_argument('--global-buffer-our-bandwidth', type = int, default = 1030181087000)
+    # ap.add_argument('--our-core-pair-x-num', type = int, default = 4)
+    # ap.add_argument('--our-core-pair-y-num', type = int, default = 8)
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 1)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 37)
     """ ============================== traverse core num ================================ """
+    
+    
+    """ ============================ P and model variation ============================== """
+    # number of chiplet group (number of layers that can execute at the same time)
+    ap.add_argument('--chiplet-block-num', type = int, default = 1) 
+    # should be integer multiple of attn heads
+    ap.add_argument('--chiplet-num-in-block', type = int, default = 24)
+    ap.add_argument('--our-core-pair-x-num', type = int, default = 4)
+    ap.add_argument('--our-core-pair-y-num', type = int, default = 4)
+    ap.add_argument('--sys-routing-en', type = float, default = 8.649423619)
+    ap.add_argument('--global-buffer-access-baseline-en', type = float, default = 2.327792289)
+    ap.add_argument('--global-buffer-access-ourdesign-en', type = float, default = 1.530428798)
+    ap.add_argument('--global-buffer-baseline-bandwidth', type = int, default = 332855093300)
+    ap.add_argument('--global-buffer-our-bandwidth', type = int, default = 386317907400)
+    ap.add_argument('--s', type = int, default = 4096)
+    ap.add_argument('--dh', type = int, default = 32)
+    
+    # """ DeiT-T P=0.5 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 0)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 192)
+    # ap.add_argument('--head-num', type = int, default = 6)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.056706114)
+    
+    # """ DeiT-T P=0.5 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 1)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 192)
+    # ap.add_argument('--head-num', type = int, default = 6)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.056706114)
+    
+    
+    # """ DeiT-T P=1 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 2)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 192)
+    # ap.add_argument('--head-num', type = int, default = 6)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.09418146)
+    
+    # """ DeiT-T P=1 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 3)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 192)
+    # ap.add_argument('--head-num', type = int, default = 6)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.09418146)
+    
+    
+    # """ DeiT-T P=2 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 4)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 192)
+    # ap.add_argument('--head-num', type = int, default = 6)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.137573964)
+    
+    # """ DeiT-T P=2 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 5)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 192)
+    # ap.add_argument('--head-num', type = int, default = 6)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.137573964)
+    
+    
+    # """ DeiT-S P=0.5 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 6)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 384)
+    # ap.add_argument('--head-num', type = int, default = 12)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.072485207)
+    
+    # """ DeiT-S P=0.5 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 7)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 384)
+    # ap.add_argument('--head-num', type = int, default = 12)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.072485207)
+    
+    
+    # """ DeiT-S P=1 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 8)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 384)
+    # ap.add_argument('--head-num', type = int, default = 12)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.168639053)
+    
+    # """ DeiT-S P=1 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 9)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 384)
+    # ap.add_argument('--head-num', type = int, default = 12)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.168639053)
+    
+    
+    # """ DeiT-S P=2 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 10)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 384)
+    # ap.add_argument('--head-num', type = int, default = 12)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.252465483)
+    
+    # """ DeiT-S P=2 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 11)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 384)
+    # ap.add_argument('--head-num', type = int, default = 12)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.252465483)
+    
+    
+    # """ DeiT-B P=0.5 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 12)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.272682446)
+    
+    # """ DeiT-B P=0.5 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 13)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.272682446)
+    
+    
+    # """ DeiT-B P=1 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 14)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.446745562)
+    
+    # """ DeiT-B P=1 DSA_D """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    # ap.add_argument('--exp-no', type = int, default = 15)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.446745562)
+    
+    
+    # """ DeiT-B P=2 DSA_S """
+    # ap.add_argument('--baseline-core-pair-x-num', type = int, default = 2)
+    # ap.add_argument('--baseline-core-pair-y-num', type = int, default = 3)
+    # ap.add_argument('--exp-no', type = int, default = 16)
+    # ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = True)
+    # ap.add_argument('--d', type = int, default = 768)
+    # ap.add_argument('--head-num', type = int, default = 24)
+    # ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.665680473)
+    
+    """ DeiT-B P=2 DSA_D """
+    ap.add_argument('--baseline-core-pair-x-num', type = int, default = 3)
+    ap.add_argument('--baseline-core-pair-y-num', type = int, default = 6)
+    ap.add_argument('--exp-no', type = int, default = 17)
+    ap.add_argument('--is-baseline-attn-on-chip', type = bool, default = False)
+    ap.add_argument('--d', type = int, default = 768)
+    ap.add_argument('--head-num', type = int, default = 24)
+    ap.add_argument('--max-sparse-num-per-row-within-block', type = float, default = 0.665680473)
+    """ ============================ P and model variation ============================== """
+    
     
     """ Energy number """
     # 1B access
@@ -677,18 +886,29 @@ def our_latency(args, global_buffer_size):
     av_mem_cycles = math.ceil((args.dh * args.mac_width * args.y) / global_buffer_bandwidth) + global_buffer_zero_load_cycles
     # TODO routing latency here
     av_calc_cycles = math.ceil(args.x * args.mac_width * args.y * math.ceil(args.dh / args.mac_width) * std_mac_cycles * (1 + args.max_sparse_num_per_row_within_block))
+    # av_calc_cycles = math.ceil(args.x * args.mac_width * args.y * math.ceil(args.dh / args.mac_width) * std_mac_cycles * (1 + args.max_sparse_num_per_row_within_block))
     qkavseg_cycles = 0
     block_num_in_reduced_dim = math.ceil(args.s / (args.mac_width * args.y))
-    if (qk_calc_cycles < av_mem_cycles):  # TODO routing latnecy here
+    if (av_calc_cycles < av_mem_cycles):  # TODO routing latnecy here
         qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_mem_cycles) # TODO routing latency here
         qkavseg_cycles += av_calc_cycles
         qkavseg_gb_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_mem_cycles)
         qkavseg_calc_cycles += av_calc_cycles
     else:
-        qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + qk_calc_cycles)
+        qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_calc_cycles)
         qkavseg_cycles += av_calc_cycles
         qkavseg_gb_cycles += block_num_in_reduced_dim * qk_mem_cycles
-        qkavseg_calc_cycles += (block_num_in_reduced_dim * qk_calc_cycles + av_calc_cycles) 
+        qkavseg_calc_cycles += (block_num_in_reduced_dim * av_calc_cycles + av_calc_cycles) 
+    # if (qk_calc_cycles < av_mem_cycles):  # TODO routing latnecy here
+    #     qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_mem_cycles) # TODO routing latency here
+    #     qkavseg_cycles += av_calc_cycles
+    #     qkavseg_gb_cycles += block_num_in_reduced_dim * (qk_mem_cycles + av_mem_cycles)
+    #     qkavseg_calc_cycles += av_calc_cycles
+    # else:
+    #     qkavseg_cycles += block_num_in_reduced_dim * (qk_mem_cycles + qk_calc_cycles)
+    #     qkavseg_cycles += av_calc_cycles
+    #     qkavseg_gb_cycles += block_num_in_reduced_dim * qk_mem_cycles
+    #     qkavseg_calc_cycles += (block_num_in_reduced_dim * qk_calc_cycles + av_calc_cycles) 
     # the final add and norm latency, pipelined
     qkavseg_cycles += math.ceil(args.x * args.mac_lane * args.dh / args.mac_lane)
     qkavseg_calc_cycles += math.ceil(args.x * args.mac_lane * args.dh / args.mac_lane)
@@ -784,11 +1004,17 @@ def our_latency(args, global_buffer_size):
     print(f"tot_fc_dram_cycles:   {tot_fc_dram_cycles}")
     print(f"tot_fc_gb_cycles:     {tot_fc_gb_cycles}")
     print(f"tot_fc_calc_cycles:   {tot_fc_calc_cycles}")
+    if (args.is_pim):
+        org_total_mac = args.our_core_pair_x_num * args.our_core_pair_y_num * 2 * args.mac_lane * args.mac_width
+        mac_ratio = org_total_mac / (org_total_mac + args.our_pim_mac_num)
+        print(f"pim-tot_fc_calc_cycles:   {math.ceil(tot_fc_calc_cycles * mac_ratio)}")
     print(f"tot_attn_dram_cycles: {tot_attn_dram_cycles}")
     print(f"tot_attn_gb_cycles:   {tot_attn_gb_cycles}")
     print(f"tot_attn_calc_cycles: {tot_attn_calc_cycles}")
     print(f"tot_other_cycles:     {tot_other_cycles}")
     print(f"tot_...+..._cycles:   {tot_fc_dram_cycles + tot_fc_gb_cycles + tot_fc_calc_cycles + tot_attn_dram_cycles + tot_attn_gb_cycles + tot_attn_calc_cycles + tot_other_cycles}")
+    if (args.is_pim):
+        print(f"pim-tot_...+..._cycles:   {tot_fc_dram_cycles + tot_fc_gb_cycles + math.ceil(tot_fc_calc_cycles * mac_ratio) + tot_attn_dram_cycles + tot_attn_gb_cycles + tot_attn_calc_cycles + tot_other_cycles}")
     # TODO layer norm  
     
     # """ s/16 * s/16 size, every element denotes the maximum sparse values among its 16 rows """
@@ -828,7 +1054,7 @@ def our_latency(args, global_buffer_size):
     
     return (cycles, attention_cycles)
 
-def baseline_latency(args, global_buffer_size):
+def softermax_baseline_latency(args, global_buffer_size):
     # ignore quantization in between
     
     # DRAM Byte per cycle
@@ -1093,11 +1319,18 @@ def baseline_latency(args, global_buffer_size):
     print(f"tot_fc_dram_cycles:   {tot_fc_dram_cycles}")
     print(f"tot_fc_gb_cycles:     {tot_fc_gb_cycles}")
     print(f"tot_fc_calc_cycles:   {tot_fc_calc_cycles}")
+    if (args.is_pim):
+        org_total_mac = args.baseline_core_pair_x_num * args.baseline_core_pair_y_num * 2 * args.mac_lane * args.mac_width
+        mac_ratio = org_total_mac / (org_total_mac + args.our_pim_mac_num)
+        print(f"pim-tot_fc_calc_cycles:   {math.ceil(tot_fc_calc_cycles * mac_ratio)}")
     print(f"tot_attn_dram_cycles: {tot_attn_dram_cycles}")
     print(f"tot_attn_gb_cycles:   {tot_attn_gb_cycles}")
     print(f"tot_attn_calc_cycles: {tot_attn_calc_cycles}")
     print(f"tot_other_cycles:     {tot_other_cycles}")
     print(f"tot_...+..._cycles:   {tot_fc_dram_cycles + tot_fc_gb_cycles + tot_fc_calc_cycles + tot_attn_dram_cycles + tot_attn_gb_cycles + tot_attn_calc_cycles + tot_other_cycles}")
+    if (args.is_pim):
+        print(f"pim-tot_...+..._cycles:   {tot_fc_dram_cycles + tot_fc_gb_cycles + math.ceil(tot_fc_calc_cycles * mac_ratio) + tot_attn_dram_cycles + tot_attn_gb_cycles + tot_attn_calc_cycles + tot_other_cycles}")
+    
     # cycles = 0
     
     # block_16M16N = 16 * args.y * math.math.ceil(args.dh / args.mac_num) * args.x + 4 - 1
@@ -1882,14 +2115,14 @@ def main():
         (our_cycles, our_attention_cycles) = our_latency(args, our_global_buffer_size)
         print("+++++++++++++++++ our latency calc end +++++++++++++++++++")
         print()
-        print("+++++++++++++++++ baseline latency calc ++++++++++++++++++")
-        (baseline_cycles, baseline_attention_cycles) = baseline_latency(args, baseline_global_buffer_size)
-        print("+++++++++++++++ baseline latency calc end ++++++++++++++++")
+        print("+++++++++++++++++ softermax baseline latency calc ++++++++++++++++++")
+        (softermax_baseline_cycles, softermax_baseline_attention_cycles) = softermax_baseline_latency(args, baseline_global_buffer_size)
+        print("+++++++++++++++ softermax baseline latency calc end ++++++++++++++++")
         print()
         print("|||||||||||||||||||||||| cycles ||||||||||||||||||||||||||")
-        print(f"baseline cycles/our cycles:           {baseline_cycles}/{our_cycles}-{baseline_cycles/our_cycles}")
-        print(f"baseline attn cycles/baseline cycles: {baseline_attention_cycles}/{baseline_cycles}-{baseline_attention_cycles/baseline_cycles}")
-        print(f"our attn cycles/our cycles:           {our_attention_cycles}/{our_cycles}-{our_attention_cycles/our_cycles}")
+        print(f"softermax baseline cycles/our cycles:                     {softermax_baseline_cycles}/{our_cycles}-{softermax_baseline_cycles/our_cycles}")
+        print(f"softermax baseline attn cycles/softermax baseline cycles: {softermax_baseline_attention_cycles}/{softermax_baseline_cycles}-{softermax_baseline_attention_cycles/softermax_baseline_cycles}")
+        print(f"our attn cycles/our cycles:                               {our_attention_cycles}/{our_cycles}-{our_attention_cycles/our_cycles}")
     
     # area_profiling(args)
     
